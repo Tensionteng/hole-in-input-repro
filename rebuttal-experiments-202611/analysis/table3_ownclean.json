@@ -1,0 +1,101 @@
+{
+  "protocol": {
+    "mix": 0.5,
+    "nominal_rate": 0.7,
+    "datasets": [
+      "ETTh1",
+      "ETTm1",
+      "weather",
+      "ETTh2",
+      "ETTm2",
+      "electricity",
+      "traffic",
+      "exchange",
+      "illness"
+    ],
+    "mechanisms": [
+      "mcar",
+      "block",
+      "mnar_high",
+      "mnar_extreme"
+    ],
+    "own_clean_aggregation": "Per dataset: median of four mechanism-specific per-window median own-clean relMSE values; overall: median of nine dataset values.",
+    "clean_change_aggregation": "Median of nine per-dataset mean clean-MSE ratios against stock, reported as percentage change.",
+    "seed_summary": "Mean and sample standard deviation across three paired training seeds."
+  },
+  "stock_anchor": {
+    "zero": 3.5077054500579834,
+    "linear": 1.5707122087478638,
+    "oracle": 1.5052430033683777
+  },
+  "models": {
+    "native": {
+      "per_seed": {
+        "20260826": {
+          "clean_change_pct": 3.229817131474011,
+          "zero": 2.0169014930725098,
+          "linear": 1.501953899860382,
+          "oracle": 1.4097991585731506
+        },
+        "20260827": {
+          "clean_change_pct": 1.1958626447807763,
+          "zero": 1.9790724515914917,
+          "linear": 1.5211362838745117,
+          "oracle": 1.3797341585159302
+        },
+        "20260828": {
+          "clean_change_pct": 1.3972824217060476,
+          "zero": 2.004083752632141,
+          "linear": 1.543505847454071,
+          "oracle": 1.4088237285614014
+        }
+      },
+      "mean": {
+        "clean_change_pct": 1.9409873993202782,
+        "zero": 2.0000192324320474,
+        "linear": 1.5221986770629883,
+        "oracle": 1.3994523485501607
+      },
+      "sample_sd": {
+        "clean_change_pct": 1.1206935533395173,
+        "zero": 0.0192392655313521,
+        "linear": 0.020796336135780254,
+        "oracle": 0.017083416800993793
+      }
+    },
+    "dual": {
+      "per_seed": {
+        "20260826": {
+          "clean_change_pct": 3.1967575199681963,
+          "zero": 2.2057411670684814,
+          "linear": 1.4964487552642822,
+          "oracle": 1.2178163528442383
+        },
+        "20260827": {
+          "clean_change_pct": 1.0941051352573394,
+          "zero": 2.2192153930664062,
+          "linear": 1.5018973350524902,
+          "oracle": 1.2162458896636963
+        },
+        "20260828": {
+          "clean_change_pct": 2.7252540325445995,
+          "zero": 2.1958908438682556,
+          "linear": 1.5074862241744995,
+          "oracle": 1.1894733309745789
+        }
+      },
+      "mean": {
+        "clean_change_pct": 2.3387055625900453,
+        "zero": 2.2069491346677146,
+        "linear": 1.501944104830424,
+        "oracle": 1.2078451911608379
+      },
+      "sample_sd": {
+        "clean_change_pct": 1.1033365544795108,
+        "zero": 0.011709100653544443,
+        "linear": 0.005518883088551457,
+        "oracle": 0.01592986263838909
+      }
+    }
+  }
+}

@@ -1,0 +1,626 @@
+[
+  {
+    "type": "file",
+    "oid": "6fd4b55c47f78a46ed3c90d45ff6d1b8c20f9dde",
+    "size": 2580,
+    "path": "controls/c2_nomiss_log.json"
+  },
+  {
+    "type": "file",
+    "oid": "0d1c582fea3960e571c7c1cf2b8b2c22f7d63e56",
+    "size": 34657059,
+    "lfs": {
+      "oid": "598aac8ad8447160c58ff9e51e9a075ea29baa63934f841a91b56b11604d234e",
+      "size": 34657059,
+      "pointerSize": 133
+    },
+    "xetHash": "a0d21779cff627e1458251241e176798d30f1b98d0e084c153c27fd7185febcb",
+    "path": "ladder_9ds/arm_I_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "20b9873b53a42d223376c4cb9fe9ae098c47d67c",
+    "size": 34657584,
+    "lfs": {
+      "oid": "25ee829c724b41ea6e7533dcaf745b9dfab7649a4943154c655e57b8f4e44144",
+      "size": 34657584,
+      "pointerSize": 133
+    },
+    "xetHash": "5db735a73c060c1f0840a8be55975832b9b4fcc3c3dcabed186424c9985f34f7",
+    "path": "ladder_9ds/arm_I_tiny_r50k.pt"
+  },
+  {
+    "type": "file",
+    "oid": "7e36829cde759869c4c79bde8388b44d92feff89",
+    "size": 34658109,
+    "lfs": {
+      "oid": "f3a12b0e995148dd13e14623f1d2ec11d8dc59b7e7672ba3cae22e0daf51974c",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "33ebc02ea1958b0c1c22127e12b096da8c4d18428c5169361615874d15978998",
+    "path": "ladder_9ds/arm_I_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "61c52b41b6ae3af98de3c2d2c877f3bcaac5c0ed",
+    "size": 34658698,
+    "lfs": {
+      "oid": "db0b87997ab7d4c64f9c171e416e8d9d3dc013ded9dfd45a92397afd7726492f",
+      "size": 34658698,
+      "pointerSize": 133
+    },
+    "xetHash": "0c134be73560d5705144e8ca45656867a4d5ea0f145dbb0405e018f0cab5cf4c",
+    "path": "ladder_9ds/arm_I_tiny_s20260901_r50k.pt"
+  },
+  {
+    "type": "file",
+    "oid": "f0ba48726ea7bc78135acf34f20cb815d7c68835",
+    "size": 34658109,
+    "lfs": {
+      "oid": "c425f8652da66e4b52c2b1aa3d6ef90fa6532e45a9e56cbf28d39daf0a387ac2",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "3d2147059f5defd546fa2f5f79f9d3f73bd3d95aea0932c6dc6d165843e08a11",
+    "path": "ladder_9ds/arm_I_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "5ce58f85247f3ac77257e5f6d775af07519c7731",
+    "size": 34658698,
+    "lfs": {
+      "oid": "2ec45bd46f4423715806f3b2fa948eb5b2b298fa5b63f521676bd636258afc1e",
+      "size": 34658698,
+      "pointerSize": 133
+    },
+    "xetHash": "7d7d74038d418de884cdddaecf625b47fe6908d10e3029824949d91ecaaee4e3",
+    "path": "ladder_9ds/arm_I_tiny_s20260902_r50k.pt"
+  },
+  {
+    "type": "file",
+    "oid": "a321041749c1d4606f81a784c864f00a9821ef5a",
+    "size": 45583703,
+    "lfs": {
+      "oid": "f011668542025b1f7b22a823c9a080e4805ae1fa4f98c13e555342e42cfb57c4",
+      "size": 45583703,
+      "pointerSize": 133
+    },
+    "xetHash": "7f1375804c2ec47142f7d375b9fcfa413664355a6f09b8a18d7c4f346356d594",
+    "path": "m2/arm_CPT.pt"
+  },
+  {
+    "type": "file",
+    "oid": "f377f7eb4cd011ab849009233e2290dc96cbb399",
+    "size": 2833,
+    "path": "m2/arm_CPT_log.json"
+  },
+  {
+    "type": "file",
+    "oid": "fa537cb2a031110077b20f51b6a43a07ec9770e5",
+    "size": 45585233,
+    "lfs": {
+      "oid": "0995f881c3e9ff81816c81109c9039c24c7110163756edf87233eaee6c9459ae",
+      "size": 45585233,
+      "pointerSize": 133
+    },
+    "xetHash": "cd40c8579a6f43291944d9d2fac1bffb4a8d65a0f89f7e1869b7b54c97ac4209",
+    "path": "m2/arm_CPT_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "1b5372b3f0a0d4b2455107df1955144791e91343",
+    "size": 2825,
+    "path": "m2/arm_CPT_s20260902_log.json"
+  },
+  {
+    "type": "file",
+    "oid": "4a176e97a76b715c161c7c4e09e55e7b1d6e0e96",
+    "size": 45585233,
+    "lfs": {
+      "oid": "cfcd28216aa975bbd8403e665a5e36df38612da4c01ca6a5f6e84ae1a8315f96",
+      "size": 45585233,
+      "pointerSize": 133
+    },
+    "xetHash": "20f7d3a94e41b56be3b51ef87c594018947668f8d1b6440e33a43aa3abcad000",
+    "path": "m2/arm_CPT_s20260903.pt"
+  },
+  {
+    "type": "file",
+    "oid": "bbfe1b6bf85114ec7db125d8ad64cb6a4901f699",
+    "size": 2825,
+    "path": "m2/arm_CPT_s20260903_log.json"
+  },
+  {
+    "type": "file",
+    "oid": "eb436576db3880af93a3f026ac0d6a9175effcc4",
+    "size": 45574679,
+    "lfs": {
+      "oid": "27608f56de8c31f322d7a627ae66348cf39343fbf550ce1c2ebc3429453ea387",
+      "size": 45574679,
+      "pointerSize": 133
+    },
+    "xetHash": "0ad0cdc34601dfdd2d67d195d013a56a9935d8747d7a7489133e368045e9edf6",
+    "path": "m2/arm_W50.pt"
+  },
+  {
+    "type": "file",
+    "oid": "dd1ab20987cad60be7dc9a42bcf5802891628b30",
+    "size": 45576145,
+    "lfs": {
+      "oid": "5b1becdb56d917da57759597e466d8ac15e66eb373cc2dc9ea8a521bfc19a72d",
+      "size": 45576145,
+      "pointerSize": 133
+    },
+    "xetHash": "17d2d6c5daf56a707f19dc7d717d02780ceefe3f6511d51383b2d8aac756efd3",
+    "path": "m2/arm_W50_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "8e2060c1c09d3ba4590e09fa58101145060b070e",
+    "size": 45576145,
+    "lfs": {
+      "oid": "41220ad3324ed634930146f60661468b770c52b0b64504f122ff81b97e6063d2",
+      "size": 45576145,
+      "pointerSize": 133
+    },
+    "xetHash": "fae2aae8924a804a2c4f70888a28a5b928d2e3f04aea7b51ec036e027da2e1b3",
+    "path": "m2/arm_W50_s20260903.pt"
+  },
+  {
+    "type": "file",
+    "oid": "7cb13245464a14b00ba7490aab123bb6299cc415",
+    "size": 34657164,
+    "lfs": {
+      "oid": "ebef7af0b34d2c317d5b6bc927c50ef21f02137245b0592993155ca58ccf0272",
+      "size": 34657164,
+      "pointerSize": 133
+    },
+    "xetHash": "0711e44268e7898307aaa196696edee67b09e2c9180ccd97e8f064514e6d0b9d",
+    "path": "parms_tiny/arm_P1_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "80ec53e0439a7764b219113751c1933930624d87",
+    "size": 34657164,
+    "lfs": {
+      "oid": "60644de98109260bf190390d53d2d7eb4d79dabd2d4632328ca241ae3edd2036",
+      "size": 34657164,
+      "pointerSize": 133
+    },
+    "xetHash": "64cf6e9ab67a089cbdb1af836040f3ad7975cf73ed3183ce50099be71eb61f43",
+    "path": "parms_tiny/arm_P2_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "29e525a594bd2b061a458eebf3e9bd262ccd7e96",
+    "size": 34658214,
+    "lfs": {
+      "oid": "92d4b91ffd1e37f8cb57a9841538c551fce378ffd10102deab702175ea4d7631",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "1a5bb9a2e9f9e042c1d6681fcaa3dcdede5f12e0c6317b595c279b065c537873",
+    "path": "parms_tiny/arm_P2_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "003f0cd21ddb989e640d76277eb5b035940990e4",
+    "size": 34658214,
+    "lfs": {
+      "oid": "caa5f697070a793ac110850bcde6aafa4d1be24cd24d78fa6d9161b39ac5933e",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "764c824d16f05738d7a5298ffae250becc939e2f714315fb6fb23cfc418cf9d3",
+    "path": "parms_tiny/arm_P2_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "87c0d6748ddf9c6e3ac2295ca51d0382edae04a7",
+    "size": 34657164,
+    "lfs": {
+      "oid": "a2e60bc84c0cc2fe5a35b8efc8ff91b77cad44427fc3fb33db316c3d0a329917",
+      "size": 34657164,
+      "pointerSize": 133
+    },
+    "xetHash": "ac165124baf4c9b8f28a76b447dac922a736335e184f4e5f2573f1f08d7ec1ff",
+    "path": "parms_tiny/arm_P3_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "7c0d385178a6732fb159490ec6c7393303087238",
+    "size": 34658214,
+    "lfs": {
+      "oid": "2bb6917d17171420bb78fb7de3656032f224ce4bade9065a4be25f5118992bb7",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "fa7f83cca12bc04abcf44848f97e24cdef7a940844f35c51356d8eafd970687e",
+    "path": "parms_tiny/arm_P3_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "d1780d9ce168c7761505b26f2210e8acf8910018",
+    "size": 34658214,
+    "lfs": {
+      "oid": "7a8f80bc4c272001eca442c83024f3b9e81c7043e4b862ca10c10ae4f28e0783",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "f07aa5a243af7e8bc664443cb5e77f2efcd1582462ecea80334833a88ca72f90",
+    "path": "parms_tiny/arm_P3_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "28f4460e99aba2c8afae235a62201c055ceb2edd",
+    "size": 34657164,
+    "lfs": {
+      "oid": "1de36ec8e988162942921464947ee5c7f908dda975f0d56b80b4add29408fe17",
+      "size": 34657164,
+      "pointerSize": 133
+    },
+    "xetHash": "9ca1f38ce32e31da9c3604e9c051e45e6b0ec9b5316aff6b67c19fcd07d2b799",
+    "path": "parms_tiny/arm_P4_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "45900e152850fe6216031d5249c4abc499e3b901",
+    "size": 34658214,
+    "lfs": {
+      "oid": "80083b27abe1f674f3ca6a05037c0227d236e79a983c4e58afa3f45d775f2a5a",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "69e0db428c9b88d16ac22f304eee8d5f038ab1f36f5db4f3f5acaf18d9776041",
+    "path": "parms_tiny/arm_P4_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "73d6fd41b28626d9b09fedffd03a8feb2767b6b3",
+    "size": 34658214,
+    "lfs": {
+      "oid": "56b15fe0322563327c6431cc4a50d2386b914298c321364539d025b3495dfcde",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "c5c6fa449f93b3b581103935dba779b1c050a5060014a26464c69ad3a512ec12",
+    "path": "parms_tiny/arm_P4_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "c9c49503173abd6a3899ae6f6ceeb1c9003c1e46",
+    "size": 34657164,
+    "lfs": {
+      "oid": "389698e94f990ed360924e597868bb989153fea6c4c5b5b12dac152241688015",
+      "size": 34657164,
+      "pointerSize": 133
+    },
+    "xetHash": "f49593deefd405f99b1527213c10c1de53ab039a82919102a6774914f8abbecd",
+    "path": "parms_tiny/arm_P8_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "03105cf7e1596abf8a826f4b517bba7e90a261a8",
+    "size": 34658214,
+    "lfs": {
+      "oid": "f882ebfffca1f15b42b91c5bc1574b843c53d3772e0b30d652ba76708e83faa2",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "c3b25dc4d5f00af468d753f2e448c330710ca7da468a1785bf7e5bd9bc84ad08",
+    "path": "parms_tiny/arm_P8_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "562c7918730c651dfd6ef3530ce676670cce3f8a",
+    "size": 34658214,
+    "lfs": {
+      "oid": "6d4d556e11acb2b98c89f5efd4518e1c77b4e562f3f784c1a3e86f01c581ea25",
+      "size": 34658214,
+      "pointerSize": 133
+    },
+    "xetHash": "73c590374612319d0984843ca296eecd933e4ddcc4464dbb8a387ff8d5498d2f",
+    "path": "parms_tiny/arm_P8_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "5b2db8ee2286fbd9be81799353f48e63dbc3935b",
+    "size": 34650070,
+    "lfs": {
+      "oid": "db040fd530a319f9a976e0dbd3267b7ddc234cf4b99881d7e7acf740e40721dc",
+      "size": 34650070,
+      "pointerSize": 133
+    },
+    "xetHash": "abcef3bbc88110a2d99c08205f32ba175d64702621bb74e5671d8eff084df797",
+    "path": "tiny_factorial/arm_A.pt"
+  },
+  {
+    "type": "file",
+    "oid": "7651d63c52084f4ca36317b2f3852371dd25bd33",
+    "size": 34658109,
+    "lfs": {
+      "oid": "b3f95cf60c78ae29b4bca5985b4751e62cadab83160179f9716c0f8f1490d878",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "9197b43f375f90fd190f62fd4cd804808f4912d531341219d3b904afb023ebd5",
+    "path": "tiny_factorial/arm_A_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "32683a21a668c944f2fd36fe575de999e294e8bd",
+    "size": 34658698,
+    "lfs": {
+      "oid": "e50f94d549d0e7fd5c1939818914ec2d19c3758384cf86bbe526b2b0a83f9dd6",
+      "size": 34658698,
+      "pointerSize": 133
+    },
+    "xetHash": "ed232437d61a305f958a5eb7b7bec2b9ff1cbe5d66958f7f30f30e89b75016e3",
+    "path": "tiny_factorial/arm_A_tiny_s20260901_r50k.pt"
+  },
+  {
+    "type": "file",
+    "oid": "1fdafec55381b0ea9fcd838703435a8af3f0874f",
+    "size": 34658109,
+    "lfs": {
+      "oid": "e56f193cf68df2db83721e7ef6ca29fcc21759b4e91cf1a828f61f60f13f6a68",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "5f386b241a17b8a413c56c1cbd3f8e130427f50c0bd378c068d2bb09ac3748c7",
+    "path": "tiny_factorial/arm_A_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "6d1ef9716ddf588e8fd189b550fc0d9e9fd2225d",
+    "size": 34658698,
+    "lfs": {
+      "oid": "c59427bee819dc823ced930626288d78a4476d9be4d53ac0617b2e3083da8d46",
+      "size": 34658698,
+      "pointerSize": 133
+    },
+    "xetHash": "b090565a63f34a58ed1318ccb1bc1acdf67b53236e9e27a1f112eeec481e5557",
+    "path": "tiny_factorial/arm_A_tiny_s20260902_r50k.pt"
+  },
+  {
+    "type": "file",
+    "oid": "cbe24782fa6c27eaf5fe9fa91b84a0bfc600d36b",
+    "size": 34650070,
+    "lfs": {
+      "oid": "ba134088fd4271f44b5a67647d768963f300804f9f3d441177f6d6dec42aab0b",
+      "size": 34650070,
+      "pointerSize": 133
+    },
+    "xetHash": "694881f23c5b0c9d10a38102934df1c9faeaab99a2a35fd70281d34b857d5b0a",
+    "path": "tiny_factorial/arm_B.pt"
+  },
+  {
+    "type": "file",
+    "oid": "f472bd2ca4bbb88211c1e27ca539da139b63010a",
+    "size": 34658109,
+    "lfs": {
+      "oid": "88a4d7772f714f315e337732f8565f3f033573915645653cc6b2e63ced665977",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "21bd1168fff81bab65b798f33c1be2802be1c6fd9c42f62248954c2c625b5e78",
+    "path": "tiny_factorial/arm_B_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "754be852397b290beab25dbcfa2bcbdeff3b1972",
+    "size": 34658109,
+    "lfs": {
+      "oid": "6f7d5f8392ada4ea4f0b04c483a2daf68121322b188e10ce18d640ca86b6a026",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "53c076a88dee6ccc9e3eb4b142e97507a09676b412ccd5567f8b93090c318625",
+    "path": "tiny_factorial/arm_B_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "0d22a4f7b0846550a8a709839b04d5b76e6ed4a7",
+    "size": 34650070,
+    "lfs": {
+      "oid": "006e7c3d7d388447a238101e2abff9a6fbb39c9050a6cbba41e7d4239149e595",
+      "size": 34650070,
+      "pointerSize": 133
+    },
+    "xetHash": "a61027e95e88c12024e503cc3cc056c4bb945a106fefdaf7e26eb64354842c99",
+    "path": "tiny_factorial/arm_C.pt"
+  },
+  {
+    "type": "file",
+    "oid": "03de412ce2dd343a1504272ae8fb68a4fb57c335",
+    "size": 34658109,
+    "lfs": {
+      "oid": "8da52e16b1c02e0e6f4e8ec2d3bab7b4a0faa5715faf9550d886d4185fd840a1",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "468ffd817ebff750054589de136f1e646380e42b4818236aa9ed999d369295c8",
+    "path": "tiny_factorial/arm_C_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "743a166aea4b142804b26846f6c43773ac45d8f2",
+    "size": 34658698,
+    "lfs": {
+      "oid": "efdca47cd331681f863ed7a9e536d25722a6dbbabc1cb5e1853297192122bd6f",
+      "size": 34658698,
+      "pointerSize": 133
+    },
+    "xetHash": "a9ed3b094f97138e2a5c3defe75fd0cc909d7fc1ba0cdae645b6bacb7985a35c",
+    "path": "tiny_factorial/arm_C_tiny_s20260901_r50k.pt"
+  },
+  {
+    "type": "file",
+    "oid": "f8bfcb75bc0da676267f30a890090cca6ec00631",
+    "size": 34658109,
+    "lfs": {
+      "oid": "d99cdd850769ac4607bfaa5e8595f4af9343b612943834b54492f15ba66ecde5",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "2682009882f396c1d2c6b7ace8b43f5cf34c7c878965eec54af0e2e923747aaf",
+    "path": "tiny_factorial/arm_C_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "1bc8ee7a589bd2c63610caf536d9ce12a8978652",
+    "size": 34658698,
+    "lfs": {
+      "oid": "8279df46afc248085024772d9c955dcf9c5b338f8863c041ce166d20db7565a2",
+      "size": 34658698,
+      "pointerSize": 133
+    },
+    "xetHash": "064cfff172312df8ffd6ae4c537c84cfa925c54504f839aa3090d441c83a43bb",
+    "path": "tiny_factorial/arm_C_tiny_s20260902_r50k.pt"
+  },
+  {
+    "type": "file",
+    "oid": "7722e35de274e26f4391acca39e330bdab7368f5",
+    "size": 34650070,
+    "lfs": {
+      "oid": "e9fcbd3b7cf589567745bb55f700204650afa215506e002d2b3cbd0b1f9ae3ae",
+      "size": 34650070,
+      "pointerSize": 133
+    },
+    "xetHash": "0ab33c894095fa690146524e26cd25837e2831c29bded308f2515dd1806bb607",
+    "path": "tiny_factorial/arm_D.pt"
+  },
+  {
+    "type": "file",
+    "oid": "f3f404ffd114f6ae3373950e9efa91cd03e42002",
+    "size": 34658109,
+    "lfs": {
+      "oid": "80be9670fab27365e665574f723c455ced8d517dbefd8fba01f1c540b7a1c5a4",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "6e1613f45ff91f879fa6da2a7de2bba8a2599c664abaa3fd06404dd4a088c0e1",
+    "path": "tiny_factorial/arm_D_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "6eea07f082d26cd43dc5ed9d30ea6525c9e16665",
+    "size": 34658109,
+    "lfs": {
+      "oid": "139d9375dbc24736087b82e0c4378e615eecdaaf24ebf4b3e93e8330559aeece",
+      "size": 34658109,
+      "pointerSize": 133
+    },
+    "xetHash": "f44d2de062fc6192b3bf36cd246d46508a7069a42c3def91857ca91a37b12a01",
+    "path": "tiny_factorial/arm_D_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "ac396c6ca611f3204c4d28e171f5031a1f5df2f3",
+    "size": 34648699,
+    "lfs": {
+      "oid": "bdc8b7fc760b6eff9410269459449e923a34efe0e8e485bc10259a146b6564e1",
+      "size": 34648699,
+      "pointerSize": 133
+    },
+    "xetHash": "88a74c48d858b1ee5f6b49d8d1d07c02816e8df2378993b857f981918d6c0b9b",
+    "path": "wiseft_tiny/arm_Q30_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "ba02f46ce5deebea15d86daa7b7c847d7b4e62c1",
+    "size": 34648699,
+    "lfs": {
+      "oid": "0ddf886b875f737c9fcc6588f29d74fd23e01fe02c306b206c71bb347275d821",
+      "size": 34648699,
+      "pointerSize": 133
+    },
+    "xetHash": "4397de23e5af69af8384c88738361d9d5ddd72864e00890073e1c08a171acaae",
+    "path": "wiseft_tiny/arm_Q50_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "00f3e6e6d2d54a48bb6799ab24d75cab600f1aea",
+    "size": 34649833,
+    "lfs": {
+      "oid": "91665abc49265aa50d996d9aaf871d0e4c5d89b4ace5cf35321745cbd2dc045a",
+      "size": 34649833,
+      "pointerSize": 133
+    },
+    "xetHash": "f793c8d583d72c2e996d0d52f6958f3d2fdd45469b1bcfb2c8aa3529fc18324e",
+    "path": "wiseft_tiny/arm_Q50_tiny_s20260901.pt"
+  },
+  {
+    "type": "file",
+    "oid": "7bea304951cea519b49e7b7ccfa033597a13717d",
+    "size": 34649833,
+    "lfs": {
+      "oid": "cf012205d66d7f9ae5dffaa2609810d7d99879d396d8937f8e40ba6593712638",
+      "size": 34649833,
+      "pointerSize": 133
+    },
+    "xetHash": "53c2ba00bcd13a2ab987fe21a817ee637e0181d17a680c1903d0a272ab6ade04",
+    "path": "wiseft_tiny/arm_Q50_tiny_s20260902.pt"
+  },
+  {
+    "type": "file",
+    "oid": "bd0861afdfce00251ec1048cecc325e6477544f6",
+    "size": 34648699,
+    "lfs": {
+      "oid": "6e0452dca92b519618c6412cbf079247431828423b695de3de9e58d8a9e11a8b",
+      "size": 34648699,
+      "pointerSize": 133
+    },
+    "xetHash": "9d755543b2bb828eb06cd5f6352d0b380ba894aeae039aad94028ace58191f4b",
+    "path": "wiseft_tiny/arm_Q70_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "d0be28ae32ca1ff1b00c4d28f2b6cd0b06fa1555",
+    "size": 34648699,
+    "lfs": {
+      "oid": "2a962537c89168fe705b9e161a97d1596c06a1be82c82dc2fe06a88a04dc90e0",
+      "size": 34648699,
+      "pointerSize": 133
+    },
+    "xetHash": "b13c3e0e3c84d20a257c90c85841f2453478f619b557c53075dc25cb90cbb4a5",
+    "path": "wiseft_tiny/arm_W30_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "4eccd07425534cec85e1bc2f1be0edcc7486fcad",
+    "size": 34648699,
+    "lfs": {
+      "oid": "67e6029c6e576f584d7c0e17586fcbfced735caba67b0f0dc17401d88dcab60f",
+      "size": 34648699,
+      "pointerSize": 133
+    },
+    "xetHash": "78ca0826339bb20666d0d5a16e0f99e3a28c610ff4240e098f11b83d9ff300b6",
+    "path": "wiseft_tiny/arm_W50_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "f8fe0e7034f6fcc53c6367c61afd51db196a379c",
+    "size": 34648699,
+    "lfs": {
+      "oid": "25e7e43514abd55b6241e6ebcf91cd26f4ab36139ce4bf63b027c348bb60b5f5",
+      "size": 34648699,
+      "pointerSize": 133
+    },
+    "xetHash": "b8ab0d5b142ae2396d4278d700cefa22550273e45e00bbac1c5810edcf0b3745",
+    "path": "wiseft_tiny/arm_W70_tiny.pt"
+  },
+  {
+    "type": "file",
+    "oid": "5d8eb0e7a6baa2dc56d1d4cfdc7d5f86cedc9cd7",
+    "size": 34648699,
+    "lfs": {
+      "oid": "9d3d1c32bea557240e3514c2e355b1b52a2b2fc6ceaedb2b7dda0f217538902a",
+      "size": 34648699,
+      "pointerSize": 133
+    },
+    "xetHash": "9abf7f09b09baaed3357e8ec88aa495f0e3fb9ba6c242f3130b86de1761d1ae7",
+    "path": "wiseft_tiny/arm_W85_tiny.pt"
+  }
+]

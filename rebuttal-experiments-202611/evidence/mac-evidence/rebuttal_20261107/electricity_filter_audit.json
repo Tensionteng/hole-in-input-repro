@@ -1,0 +1,14 @@
+{
+  "raw_rows": 96300,
+  "nonfinite_context": 0,
+  "nonfinite_target": 0,
+  "constant_context": 355,
+  "original_keep": 95945,
+  "base_mse_eligible": 95945,
+  "additional_base_denominator_exclusions": 0,
+  "channel_exclusions": {
+    "182": 300,
+    "298": 55
+  },
+  "scope": "Original clean input/target eligibility precedes all inference. Absolute MSE uses all retained predictions; no own-clean closure filter is applied."
+}

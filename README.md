@@ -39,6 +39,12 @@ continued-pretraining (CPT) recipe restores the use of repaired values.
    `s65_fairbudget`, `s69_arena`. Trained checkpoints are published on
    Hugging Face (see `ckpts/README.md`); the headline WiSE-FT arms can also be
    synthesized locally as `0.5 * CPT + 0.5 * stock`.
+5. **Inspect the November rebuttal controls.** The
+   `rebuttal-experiments-202611/` archive contains the matched-CPT,
+   exact-count, full-channel, recorded-gap and final-CPT SAITS/BRITS records,
+   including retained per-window errors and a standard-library reanalysis of
+   the matched-CPT own-clean metrics. Its README documents protocols, result
+   locations and unavailable original inputs.
 
 ## Layout
 
@@ -52,6 +58,9 @@ continued-pretraining (CPT) recipe restores the use of repaired values.
     `claims_*.json` (values the verifiers assert).
   - `manifest.json` (repo root) maps each paper claim to its source
     checkpoint, result JSON and generator/verifier.
+- `rebuttal-experiments-202611/` — independently scoped rebuttal source,
+  protocols and result arrays; see its README for the experiment map and
+  archive-specific data boundaries.
 - `data/` — dataset fetch/prep scripts only (no corpora in git).
 - `paper/iclr2026/figures/` — figure/table generators plus
   `dataset_counts.json` and `counts.tex`, so the audit scripts run unmodified.

@@ -1,0 +1,25 @@
+clean electricity plain 1.110163688659668
+clean electricity native 1.070021152496338
+clean electricity dual 1.1119694709777832
+clean electricity dual_obsnorm 1.141048550605774
+cell electricity mnar_high_0.7_0.0_plain 23.429828643798828 49.93164768698625
+cell electricity mnar_high_0.7_0.25_plain 13.25848388671875 49.89003108104225
+cell electricity mnar_high_0.7_0.5_plain 6.145196914672852 49.90446005796548
+cell electricity mnar_high_0.7_0.75_plain 2.056098222732544 49.97249719395768
+cell electricity mnar_high_0.7_1.0_plain 1.0 50.06879216700327
+cell electricity mnar_high_0.7_0.0_native 22.723405838012695 50.29075243906118
+cell electricity mnar_high_0.7_0.25_native 14.990105628967285 50.408449855982326
+cell electricity mnar_high_0.7_0.5_native 8.822503089904785 50.36182347300928
+cell electricity mnar_high_0.7_0.75_native 4.827305793762207 50.2655310559785
+cell electricity mnar_high_0.7_1.0_native 3.3964531421661377 50.227792814024724
+cell electricity mnar_high_0.7_0.0_dual 22.321535110473633 50.19993303192314
+cell electricity mnar_high_0.7_0.25_dual 12.33122444152832 50.15090393391438
+cell electricity mnar_high_0.7_0.5_dual 5.481711387634277 50.10183978697751
+cell electricity mnar_high_0.7_0.75_dual 2.122750759124756 50.09624368895311
+cell electricity mnar_high_0.7_1.0_dual 2.392246961593628 50.05988815391902
+cell electricity mnar_high_0.7_0.0_dual_obsnorm 20.530311584472656 50.0612422330305
+cell electricity mnar_high_0.7_0.25_dual_obsnorm 15.28955078125 50.075770970084704
+cell electricity mnar_high_0.7_0.5_dual_obsnorm 12.918689727783203 50.016169230104424
+cell electricity mnar_high_0.7_0.75_dual_obsnorm 11.741613388061523 50.064702878007665
+cell electricity mnar_high_0.7_1.0_dual_obsnorm 11.935272216796875 50.071830766042694
+COMPLETE electricity 1005.2640966780018

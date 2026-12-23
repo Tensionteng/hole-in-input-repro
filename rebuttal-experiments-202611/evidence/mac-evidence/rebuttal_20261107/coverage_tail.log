@@ -1,0 +1,17 @@
+VERIFIED_IDLE 0 after electricity 6
+VERIFIED_IDLE 1 after electricity 7
+VERIFIED_IDLE 4 after traffic 2
+VERIFIED_IDLE 2 after traffic 0
+VERIFIED_IDLE 7 after traffic 5
+VERIFIED_IDLE 6 after traffic 4
+VERIFIED_IDLE 3 after traffic 1
+VERIFIED_IDLE 5 after traffic 3
+COMPLETE electricity 2 gpu 4
+COMPLETE electricity 0 gpu 2
+COMPLETE electricity 5 gpu 7
+COMPLETE electricity 4 gpu 6
+COMPLETE electricity 1 gpu 3
+COMPLETE electricity 3 gpu 5
+COMPLETE traffic 6 gpu 0
+COMPLETE traffic 7 gpu 1
+ALL320COMPLETE

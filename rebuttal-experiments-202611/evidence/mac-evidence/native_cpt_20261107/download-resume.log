@@ -1,0 +1,129 @@
+monash_tourism_yearly/train-00000-of-00001.parquet existing
+dominick/train-00000-of-00001.parquet existing
+monash_m3_quarterly/train-00000-of-00001.parquet existing
+solar/train-00006-of-00009.parquet existing
+monash_fred_md/train-00000-of-00001.parquet existing
+m4_hourly/train-00000-of-00001.parquet existing
+nn5/train-00000-of-00001.parquet existing
+monash_cif_2016/train-00000-of-00001.parquet existing
+m4_yearly/train-00000-of-00001.parquet existing
+monash_tourism_quarterly/train-00000-of-00001.parquet existing
+monash_tourism_monthly/train-00000-of-00001.parquet existing
+mexico_city_bikes/train-00000-of-00001.parquet existing
+m5/train-00000-of-00001.parquet existing
+monash_m1_quarterly/train-00000-of-00001.parquet existing
+solar/train-00004-of-00009.parquet existing
+monash_m1_yearly/train-00000-of-00001.parquet existing
+m4_daily/train-00000-of-00001.parquet existing
+taxi_1h/train-00000-of-00001.parquet existing
+ercot/train-00000-of-00001.parquet existing
+solar/train-00007-of-00009.parquet existing
+m4_quarterly/train-00000-of-00001.parquet existing
+m4_monthly/train-00000-of-00001.parquet existing
+solar/train-00002-of-00009.parquet existing
+monash_nn5_weekly/train-00000-of-00001.parquet existing
+solar/train-00001-of-00009.parquet existing
+m4_weekly/train-00000-of-00001.parquet existing
+monash_london_smart_meters/train-00000-of-00003.parquet existing
+monash_saugeenday/train-00000-of-00001.parquet existing
+monash_m1_monthly/train-00000-of-00001.parquet existing
+monash_rideshare/train-00000-of-00001.parquet existing
+monash_london_smart_meters/train-00002-of-00003.parquet existing
+monash_london_smart_meters/train-00001-of-00003.parquet existing
+monash_pedestrian_counts/train-00000-of-00001.parquet existing
+monash_hospital/train-00000-of-00001.parquet existing
+solar/train-00000-of-00009.parquet existing
+solar/train-00008-of-00009.parquet existing
+monash_m3_yearly/train-00000-of-00001.parquet existing
+monash_m3_monthly/train-00000-of-00001.parquet existing
+solar/train-00005-of-00009.parquet existing
+solar/train-00003-of-00009.parquet existing
+taxi_30min/train-00000-of-00001.parquet existing
+training_corpus/kernel_synth_1m/train-00000-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00001-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00002-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00003-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00004-of-00020.parquet existing
+solar_1h/train-00000-of-00001.parquet existing
+training_corpus/kernel_synth_1m/train-00006-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00007-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00008-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00013-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00011-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00016-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00012-of-00020.parquet existing
+training_corpus/kernel_synth_1m/train-00014-of-00020.parquet existing
+ushcn_daily/train-00001-of-00003.parquet existing
+ushcn_daily/train-00002-of-00003.parquet existing
+weatherbench_daily/train-00001-of-00040.parquet existing
+weatherbench_daily/train-00003-of-00040.parquet existing
+weatherbench_daily/train-00004-of-00040.parquet existing
+weatherbench_daily/train-00006-of-00040.parquet existing
+weatherbench_daily/train-00007-of-00040.parquet existing
+uber_tlc_hourly/train-00000-of-00001.parquet existing
+ushcn_daily/train-00000-of-00003.parquet existing
+weatherbench_daily/train-00010-of-00040.parquet existing
+weatherbench_daily/train-00011-of-00040.parquet existing
+weatherbench_daily/train-00012-of-00040.parquet existing
+weatherbench_daily/train-00002-of-00040.parquet existing
+weatherbench_daily/train-00014-of-00040.parquet existing
+weatherbench_daily/train-00005-of-00040.parquet existing
+uber_tlc_daily/train-00000-of-00001.parquet existing
+weatherbench_daily/train-00019-of-00040.parquet existing
+weatherbench_daily/train-00008-of-00040.parquet existing
+weatherbench_daily/train-00013-of-00040.parquet existing
+weatherbench_daily/train-00021-of-00040.parquet existing
+weatherbench_daily/train-00023-of-00040.parquet existing
+weatherbench_daily/train-00017-of-00040.parquet existing
+weatherbench_daily/train-00025-of-00040.parquet existing
+weatherbench_daily/train-00015-of-00040.parquet existing
+weatherbench_daily/train-00027-of-00040.parquet existing
+weatherbench_daily/train-00028-of-00040.parquet existing
+weatherbench_daily/train-00022-of-00040.parquet complete
+weatherbench_daily/train-00030-of-00040.parquet existing
+weatherbench_daily/train-00031-of-00040.parquet existing
+training_corpus/kernel_synth_1m/train-00015-of-00020.parquet complete
+weatherbench_daily/train-00033-of-00040.parquet existing
+weatherbench_daily/train-00034-of-00040.parquet existing
+weatherbench_daily/train-00035-of-00040.parquet existing
+weatherbench_daily/train-00036-of-00040.parquet complete
+weatherbench_daily/train-00000-of-00040.parquet complete
+training_corpus/kernel_synth_1m/train-00017-of-00020.parquet complete
+retry training_corpus/kernel_synth_1m/train-00009-of-00020.parquet 1 RuntimeError
+retry weatherbench_daily/train-00018-of-00040.parquet 1 RuntimeError
+retry training_corpus/kernel_synth_1m/train-00005-of-00020.parquet 1 RuntimeError
+retry weatherbench_daily/train-00032-of-00040.parquet 1 RuntimeError
+retry training_corpus/kernel_synth_1m/train-00010-of-00020.parquet 1 RuntimeError
+retry weatherbench_daily/train-00018-of-00040.parquet 2 RuntimeError
+retry weatherbench_daily/train-00020-of-00040.parquet 1 RuntimeError
+retry weatherbench_daily/train-00029-of-00040.parquet 1 RuntimeError
+training_corpus/kernel_synth_1m/train-00018-of-00020.parquet complete
+training_corpus/kernel_synth_1m/train-00019-of-00020.parquet complete
+weatherbench_daily/train-00038-of-00040.parquet complete
+retry weatherbench_daily/train-00029-of-00040.parquet 2 RuntimeError
+retry wiki_daily_100k/train-00000-of-00005.parquet 1 RuntimeError
+retry wiki_daily_100k/train-00001-of-00005.parquet 1 RuntimeError
+retry wiki_daily_100k/train-00002-of-00005.parquet 1 RuntimeError
+retry wiki_daily_100k/train-00001-of-00005.parquet 2 RuntimeError
+wiki_daily_100k/train-00000-of-00005.parquet complete
+training_corpus/kernel_synth_1m/train-00009-of-00020.parquet complete
+retry wiki_daily_100k/train-00002-of-00005.parquet 2 RuntimeError
+weatherbench_daily/train-00009-of-00040.parquet complete
+wind_farms_daily/train-00000-of-00001.parquet complete
+training_corpus/kernel_synth_1m/train-00005-of-00020.parquet complete
+weatherbench_daily/train-00037-of-00040.parquet complete
+wiki_daily_100k/train-00003-of-00005.parquet complete
+wiki_daily_100k/train-00004-of-00005.parquet complete
+wiki_daily_100k/train-00002-of-00005.parquet complete
+wind_farms_hourly/train-00000-of-00001.parquet complete
+weatherbench_daily/train-00039-of-00040.parquet complete
+weatherbench_daily/train-00024-of-00040.parquet complete
+weatherbench_daily/train-00016-of-00040.parquet complete
+training_corpus/kernel_synth_1m/train-00010-of-00020.parquet complete
+weatherbench_daily/train-00029-of-00040.parquet complete
+weatherbench_daily/train-00018-of-00040.parquet complete
+weatherbench_daily/train-00026-of-00040.parquet complete
+wiki_daily_100k/train-00001-of-00005.parquet complete
+weatherbench_daily/train-00032-of-00040.parquet complete
+weatherbench_daily/train-00020-of-00040.parquet complete
+COMPLETE 114 30697888343

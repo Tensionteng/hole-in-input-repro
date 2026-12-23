@@ -1,0 +1,28 @@
+{
+  "dual_closure": {
+    "positive_cells": 42,
+    "median_closure": 0.5831539918271389,
+    "negative_cells": [
+      "exchange|mnar_high|0.3",
+      "exchange|mnar_high|0.7"
+    ]
+  },
+  "dual_obsnorm_closure": {
+    "positive_cells": 37,
+    "median_closure": 0.44786979386930226,
+    "negative_cells": [
+      "ETTh2|mcar|0.7",
+      "exchange|mcar|0.7",
+      "illness|mnar_high|0.3",
+      "illness|mnar_high|0.7",
+      "illness|mnar_extreme|0.3",
+      "electricity|mnar_high|0.7",
+      "traffic|mnar_high|0.7"
+    ]
+  },
+  "envelope_closure": {
+    "positive_cells": 44,
+    "median_closure": 0.7322871389157347,
+    "negative_cells": []
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "protocol": "same random-window pool; ratio of group medians; no test-selected convention; descriptive, no paired CI",
+  "rows": [
+    {
+      "model": "Bolt",
+      "bin": "0.00-0.01",
+      "n": 4308,
+      "stock_nan": 0.6612879037857056,
+      "stock_linear": 0.6610819101333618,
+      "retrofit_linear": 0.6988281607627869,
+      "retrofit_linear_vs_stock_nan_pct": 5.676840111874548
+    },
+    {
+      "model": "Bolt",
+      "bin": "0.01-0.05",
+      "n": 2327,
+      "stock_nan": 0.8427454233169556,
+      "stock_linear": 0.8542822599411011,
+      "retrofit_linear": 0.8555009365081787,
+      "retrofit_linear_vs_stock_nan_pct": 1.5135665929835396
+    },
+    {
+      "model": "Bolt",
+      "bin": "0.05-0.15",
+      "n": 625,
+      "stock_nan": 1.1455724239349365,
+      "stock_linear": 1.366760492324829,
+      "retrofit_linear": 1.2746168375015259,
+      "retrofit_linear_vs_stock_nan_pct": 11.264622896851307
+    },
+    {
+      "model": "Bolt",
+      "bin": "0.15-0.30",
+      "n": 208,
+      "stock_nan": 1.2067503929138184,
+      "stock_linear": 1.737606167793274,
+      "retrofit_linear": 1.4296902418136597,
+      "retrofit_linear_vs_stock_nan_pct": 18.474396213912225
+    },
+    {
+      "model": "Bolt",
+      "bin": "0.30-1.01",
+      "n": 257,
+      "stock_nan": 1.167435884475708,
+      "stock_linear": 1.7295228242874146,
+      "retrofit_linear": 1.444892168045044,
+      "retrofit_linear_vs_stock_nan_pct": 23.766297340940557
+    },
+    {
+      "model": "chronos2",
+      "bin": "0.00-0.01",
+      "n": 4308,
+      "stock_nan": 0.6279697418212891,
+      "stock_linear": 0.6289694905281067,
+      "retrofit_linear": 0.6266707181930542,
+      "retrofit_linear_vs_stock_nan_pct": -0.20686086314721797
+    },
+    {
+      "model": "chronos2",
+      "bin": "0.01-0.05",
+      "n": 2327,
+      "stock_nan": 0.8262394666671753,
+      "stock_linear": 0.8604256510734558,
+      "retrofit_linear": 0.8602839708328247,
+      "retrofit_linear_vs_stock_nan_pct": 4.120416118946202
+    },
+    {
+      "model": "chronos2",
+      "bin": "0.05-0.15",
+      "n": 625,
+      "stock_nan": 1.0735617876052856,
+      "stock_linear": 1.4453309774398804,
+      "retrofit_linear": 1.3725249767303467,
+      "retrofit_linear_vs_stock_nan_pct": 27.847785993942264
+    },
+    {
+      "model": "chronos2",
+      "bin": "0.15-0.30",
+      "n": 208,
+      "stock_nan": 1.1688112020492554,
+      "stock_linear": 2.0198400020599365,
+      "retrofit_linear": 1.693695306777954,
+      "retrofit_linear_vs_stock_nan_pct": 44.907518323611974
+    },
+    {
+      "model": "chronos2",
+      "bin": "0.30-1.01",
+      "n": 257,
+      "stock_nan": 1.0797512531280518,
+      "stock_linear": 1.8223869800567627,
+      "retrofit_linear": 1.4954426288604736,
+      "retrofit_linear_vs_stock_nan_pct": 38.498809288543015
+    },
+    {
+      "model": "moirai2",
+      "bin": "0.00-0.01",
+      "n": 4308,
+      "stock_nan": 0.6331820487976074,
+      "stock_linear": 0.6328694820404053,
+      "retrofit_linear": 0.6411468386650085,
+      "retrofit_linear_vs_stock_nan_pct": 1.257898874822172
+    },
+    {
+      "model": "moirai2",
+      "bin": "0.01-0.05",
+      "n": 2327,
+      "stock_nan": 0.8650085926055908,
+      "stock_linear": 0.8916385173797607,
+      "retrofit_linear": 0.8730230331420898,
+      "retrofit_linear_vs_stock_nan_pct": 0.9265157138332869
+    },
+    {
+      "model": "moirai2",
+      "bin": "0.05-0.15",
+      "n": 625,
+      "stock_nan": 1.7738795280456543,
+      "stock_linear": 1.8285315036773682,
+      "retrofit_linear": 1.7448797225952148,
+      "retrofit_linear_vs_stock_nan_pct": -1.6348238418642524
+    },
+    {
+      "model": "moirai2",
+      "bin": "0.15-0.30",
+      "n": 208,
+      "stock_nan": 2.3823797702789307,
+      "stock_linear": 2.40594744682312,
+      "retrofit_linear": 2.0676589012145996,
+      "retrofit_linear_vs_stock_nan_pct": -13.210356845310322
+    },
+    {
+      "model": "moirai2",
+      "bin": "0.30-1.01",
+      "n": 257,
+      "stock_nan": 2.272249460220337,
+      "stock_linear": 1.937529444694519,
+      "retrofit_linear": 1.794625163078308,
+      "retrofit_linear_vs_stock_nan_pct": -21.019888243067918
+    }
+  ]
+}

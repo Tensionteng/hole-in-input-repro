@@ -1,0 +1,26 @@
+/path/to/s12558_rate/env/lib/python3.12/site-packages/chronos/chronos_bolt.py:546: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+/path/to/s12558_rate/env/lib/python3.12/site-packages/chronos/chronos_bolt.py:546: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+ANCHOR ETTh1 clean:none:0.0 1.240438640692787e-09
+ANCHOR ETTh1 mcar:linear:0.3 1.3459485748157363e-09
+ANCHOR ETTh1 block:linear:0.7 6.348301884173679e-10
+ANCHOR ETTh1 mnar_high:linear:0.7 4.4793391218433953e-11
+ANCHOR ETTh1 mnar_extreme:linear:0.7 4.436067069235605e-10
+CELL ETTh1 mcar:linear:0.1 rate 0.1015625 relMSE 1.003589041791405
+CELL ETTh1 block:linear:0.1 rate 0.1015625 relMSE 1.0178865311913323
+CELL ETTh1 mnar_high:linear:0.1 rate 0.1015625 relMSE 1.0000251746122832
+CELL ETTh1 mnar_extreme:linear:0.1 rate 0.1015625 relMSE 1.0393419151730385
+CELL ETTh1 mcar:linear:0.3 rate 0.30078125 relMSE 1.010699076512996
+CELL ETTh1 block:linear:0.3 rate 0.30078125 relMSE 1.140934726969033
+CELL ETTh1 mnar_high:linear:0.3 rate 0.30078125 relMSE 1.0995310472783673
+CELL ETTh1 mnar_extreme:linear:0.3 rate 0.30078125 relMSE 1.3522358376196282
+CELL ETTh1 mcar:linear:0.5 rate 0.5 relMSE 1.052362587388343
+CELL ETTh1 block:linear:0.5 rate 0.5 relMSE 1.4801735822422648
+CELL ETTh1 mnar_high:linear:0.5 rate 0.5 relMSE 1.4332424026952617
+CELL ETTh1 mnar_extreme:linear:0.5 rate 0.5 relMSE 1.531008675347348
+CELL ETTh1 mcar:linear:0.7 rate 0.701171875 relMSE 1.2605765709772285
+CELL ETTh1 block:linear:0.7 rate 0.701171875 relMSE 2.096399602464778
+CELL ETTh1 mnar_high:linear:0.7 rate 0.701171875 relMSE 2.518525280271543
+CELL ETTh1 mnar_extreme:linear:0.7 rate 0.701171875 relMSE 1.9290770276224294
+COMPLETE ETTh1 16

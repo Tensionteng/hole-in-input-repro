@@ -1,0 +1,30 @@
+{
+  "dataset": "electricity",
+  "scope": "all_channels",
+  "n_windows": 300,
+  "channels": 321,
+  "raw_series": 96300,
+  "finite_variable_series": 95945,
+  "eligible_series": 95945,
+  "seed": 20250810,
+  "ifaces": [
+    "plain",
+    "native",
+    "dual",
+    "dual_obsnorm"
+  ],
+  "cells": {},
+  "clean_own": {
+    "plain": 1.110163688659668,
+    "native": 1.070021152496338,
+    "dual": 1.1119694709777832,
+    "dual_obsnorm": 1.141048550605774
+  },
+  "environment": {
+    "host": "A100-worker",
+    "torch": "2.11.0+cu130",
+    "gpu": "NVIDIA A100-SXM4-40GB"
+  },
+  "status": "clean_complete",
+  "elapsed_seconds": 245.02748433803208
+}

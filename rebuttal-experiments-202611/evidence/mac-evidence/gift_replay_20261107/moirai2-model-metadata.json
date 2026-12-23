@@ -1,0 +1,87 @@
+{
+  "_id": "689360ce015773f01e661933",
+  "id": "Salesforce/moirai-2.0-R-small",
+  "private": false,
+  "pipeline_tag": "time-series-forecasting",
+  "tags": [
+    "safetensors",
+    "time series",
+    "forecasting",
+    "pretrained models",
+    "foundation models",
+    "time series foundation models",
+    "time-series",
+    "time-series-forecasting",
+    "arxiv:2403.07815",
+    "arxiv:2402.02592",
+    "arxiv:2511.11698",
+    "license:cc-by-nc-4.0",
+    "region:us"
+  ],
+  "downloads": 252404,
+  "likes": 51,
+  "modelId": "Salesforce/moirai-2.0-R-small",
+  "author": "Salesforce",
+  "sha": "30f43ff08c8494f4943ae1521e9d4e94a0fbb389",
+  "lastModified": "2026-01-29T02:01:22.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "cc-by-nc-4.0",
+    "pipeline_tag": "time-series-forecasting",
+    "tags": [
+      "time series",
+      "forecasting",
+      "pretrained models",
+      "foundation models",
+      "time series foundation models",
+      "time-series"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c8833bb32cb3909694efb546c58f857e54f4603a",
+      "size": 3170
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "e5117c0f34056ab8b5ef57202b9dffa6ad39059a",
+      "size": 291
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "57bacd0ed2b56dea08f24d11da98b382b35c1a33",
+      "size": 45557824,
+      "lfs": {
+        "sha256": "fb5652a3db8ea572606221b7cb1e77bb8962b168e4d4cc752cf31ceb04074669",
+        "size": 45557824,
+        "pointerSize": 133
+      }
+    }
+  ],
+  "spaces": [
+    "Vishwas1/Moirai_Stock_Price_Predictor",
+    "TSFM-ai/future-ts",
+    "Taylor1998/Moirai-2.0-API",
+    "GoshawkVortexAI/Goshawk_Stock_Price_Predictor",
+    "walidhadri/timeseries-forecasting-playground",
+    "ytzhang37/fev-bench",
+    "YongboYu/pmf-tsfm-demo"
+  ],
+  "createdAt": "2025-08-06T14:03:58.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 11387208
+    },
+    "total": 11387208
+  },
+  "usedStorage": 45557824
+}

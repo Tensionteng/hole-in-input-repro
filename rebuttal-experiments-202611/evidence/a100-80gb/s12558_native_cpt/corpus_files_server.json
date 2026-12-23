@@ -1,0 +1,166 @@
+{
+  "repo": "autogluon/chronos_datasets",
+  "revision": "eeecad0b82a8c237e212ce6f8d1abecb513e2cec",
+  "files": [
+    {
+      "path": "dominick/train-00000-of-00001.parquet",
+      "size": 42290010
+    },
+    {
+      "path": "ercot/train-00000-of-00001.parquet",
+      "size": 14504261
+    },
+    {
+      "path": "m4_daily/train-00000-of-00001.parquet",
+      "size": 65546675
+    },
+    {
+      "path": "m4_hourly/train-00000-of-00001.parquet",
+      "size": 1336971
+    },
+    {
+      "path": "m4_monthly/train-00000-of-00001.parquet",
+      "size": 52772258
+    },
+    {
+      "path": "m4_quarterly/train-00000-of-00001.parquet",
+      "size": 13269789
+    },
+    {
+      "path": "m4_weekly/train-00000-of-00001.parquet",
+      "size": 2556691
+    },
+    {
+      "path": "m4_yearly/train-00000-of-00001.parquet",
+      "size": 5488601
+    },
+    {
+      "path": "m5/train-00000-of-00001.parquet",
+      "size": 78063286
+    },
+    {
+      "path": "mexico_city_bikes/train-00000-of-00001.parquet",
+      "size": 103206946
+    },
+    {
+      "path": "monash_cif_2016/train-00000-of-00001.parquet",
+      "size": 70876
+    },
+    {
+      "path": "monash_fred_md/train-00000-of-00001.parquet",
+      "size": 412207
+    },
+    {
+      "path": "monash_hospital/train-00000-of-00001.parquet",
+      "size": 117078
+    },
+    {
+      "path": "monash_london_smart_meters/train-00000-of-00003.parquet",
+      "size": 204153500
+    },
+    {
+      "path": "monash_london_smart_meters/train-00001-of-00003.parquet",
+      "size": 198328771
+    },
+    {
+      "path": "monash_london_smart_meters/train-00002-of-00003.parquet",
+      "size": 194906848
+    },
+    {
+      "path": "monash_m1_monthly/train-00000-of-00001.parquet",
+      "size": 244372
+    },
+    {
+      "path": "monash_m1_quarterly/train-00000-of-00001.parquet",
+      "size": 48439
+    },
+    {
+      "path": "monash_m1_yearly/train-00000-of-00001.parquet",
+      "size": 30754
+    },
+    {
+      "path": "monash_m3_monthly/train-00000-of-00001.parquet",
+      "size": 589699
+    },
+    {
+      "path": "monash_m3_quarterly/train-00000-of-00001.parquet",
+      "size": 188543
+    },
+    {
+      "path": "monash_m3_yearly/train-00000-of-00001.parquet",
+      "size": 100184
+    },
+    {
+      "path": "monash_nn5_weekly/train-00000-of-00001.parquet",
+      "size": 64620
+    },
+    {
+      "path": "monash_pedestrian_counts/train-00000-of-00001.parquet",
+      "size": 12377357
+    },
+    {
+      "path": "monash_rideshare/train-00000-of-00001.parquet",
+      "size": 781873
+    },
+    {
+      "path": "monash_saugeenday/train-00000-of-00001.parquet",
+      "size": 222678
+    },
+    {
+      "path": "monash_tourism_monthly/train-00000-of-00001.parquet",
+      "size": 334951
+    },
+    {
+      "path": "monash_tourism_quarterly/train-00000-of-00001.parquet",
+      "size": 177407
+    },
+    {
+      "path": "monash_tourism_yearly/train-00000-of-00001.parquet",
+      "size": 81479
+    },
+    {
+      "path": "nn5/train-00000-of-00001.parquet",
+      "size": 203096
+    },
+    {
+      "path": "solar/train-00000-of-00009.parquet",
+      "size": 167981038
+    },
+    {
+      "path": "solar/train-00001-of-00009.parquet",
+      "size": 169678766
+    },
+    {
+      "path": "solar/train-00002-of-00009.parquet",
+      "size": 165665816
+    },
+    {
+      "path": "solar/train-00003-of-00009.parquet",
+      "size": 167599678
+    },
+    {
+      "path": "solar/train-00004-of-00009.parquet",
+      "size": 167206006
+    },
+    {
+      "path": "solar/train-00005-of-00009.parquet",
+      "size": 166650129
+    },
+    {
+      "path": "solar/train-00006-of-00009.parquet",
+      "size": 166697112
+    },
+    {
+      "path": "solar/train-00007-of-00009.parquet",
+      "size": 168048692
+    },
+    {
+      "path": "solar/train-00008-of-00009.parquet",
+      "size": 168397683
+    },
+    {
+      "path": "solar_1h/train-00000-of-00001.parquet",
+      "size": 124515417
+    }
+  ]
+}

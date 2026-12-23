@@ -1,0 +1,82 @@
+label,arm,fill,reference_arm,reference_fill,block_width,replicates,lower_pct,upper_pct,blocks_ETTh1,blocks_ETTm1,blocks_weather
+matched dual vs matched native,matched_dual,linear,matched_native,linear,288,2000,-2.4797083958936827,2.6801568325624228,12,46,35
+published Q50 vs stock_native,published_Q50,linear,stock_native,linear,288,2000,-6.438448091406034,1.1210293803018208,12,46,35
+published Q50 vs stock_plain,published_Q50,linear,stock_plain,linear,288,2000,-5.116264225473058,0.9485705574798359,12,46,35
+matched dual vs matched native,matched_dual,saits,matched_native,saits,288,2000,-7.323549097740823,-2.3656996555616647,12,46,35
+published Q50 vs stock_native,published_Q50,saits,stock_native,saits,288,2000,-10.504859912154703,-3.7838775443006076,12,46,35
+published Q50 vs stock_plain,published_Q50,saits,stock_plain,saits,288,2000,-12.611373579695552,-2.324617953008639,12,46,35
+matched dual vs matched native,matched_dual,brits,matched_native,brits,288,2000,-5.26530471185195,0.3600711323629286,12,46,35
+published Q50 vs stock_native,published_Q50,brits,stock_native,brits,288,2000,-10.983138777149511,-2.6241423082626834,12,46,35
+published Q50 vs stock_plain,published_Q50,brits,stock_plain,brits,288,2000,-9.190593609907163,-1.0326351002542822,12,46,35
+matched dual vs matched native,matched_dual,oracle,matched_native,oracle,288,2000,-6.585482630086015,-0.998193227986499,12,46,35
+published Q50 vs stock_native,published_Q50,oracle,stock_native,oracle,288,2000,-12.555937396001356,-3.4339740466636406,12,46,35
+published Q50 vs stock_plain,published_Q50,oracle,stock_plain,oracle,288,2000,-42.21191325082951,-19.438603031030333,12,46,35
+saits vs linear,stock_native,saits,stock_native,linear,288,2000,-0.035374938703279096,1.2163364884576668,12,46,35
+brits vs linear,stock_native,brits,stock_native,linear,288,2000,0.6260435328443259,1.72923589087953,12,46,35
+oracle vs linear,stock_native,oracle,stock_native,linear,288,2000,0.24851628366714867,1.9974409512619133,12,46,35
+saits vs linear,stock_plain,saits,stock_plain,linear,288,2000,0.7700254360063425,5.13089662363283,12,46,35
+brits vs linear,stock_plain,brits,stock_plain,linear,288,2000,0.4443477174917074,6.98558855992182,12,46,35
+oracle vs linear,stock_plain,oracle,stock_plain,linear,288,2000,10.488322760163541,21.631345674447008,12,46,35
+saits vs linear,published_Q50,saits,published_Q50,linear,288,2000,-3.369071392460243,0.4009523940279578,12,46,35
+brits vs linear,published_Q50,brits,published_Q50,linear,288,2000,-0.5490224670283491,2.5837585985150184,12,46,35
+oracle vs linear,published_Q50,oracle,published_Q50,linear,288,2000,0.2467694129396837,3.380991226585864,12,46,35
+saits vs linear,matched_native,saits,matched_native,linear,288,2000,-0.2236880308542169,0.39345962924446193,12,46,35
+brits vs linear,matched_native,brits,matched_native,linear,288,2000,0.11071401265967395,0.7391817985772677,12,46,35
+oracle vs linear,matched_native,oracle,matched_native,linear,288,2000,-0.011202553441708172,1.1954789743858047,12,46,35
+saits vs linear,matched_dual,saits,matched_dual,linear,288,2000,-2.9764712290610738,0.525532114298087,12,46,35
+brits vs linear,matched_dual,brits,matched_dual,linear,288,2000,0.3840736281809741,3.5493595426062483,12,46,35
+oracle vs linear,matched_dual,oracle,matched_dual,linear,288,2000,0.5973552585185377,3.870877854279839,12,46,35
+matched dual vs matched native,matched_dual,linear,matched_native,linear,576,2000,-2.235480874791678,2.4106777243106325,6,24,19
+published Q50 vs stock_native,published_Q50,linear,stock_native,linear,576,2000,-5.688415870840726,0.7746992766757838,6,24,19
+published Q50 vs stock_plain,published_Q50,linear,stock_plain,linear,576,2000,-5.551618643997515,0.8971602101274885,6,24,19
+matched dual vs matched native,matched_dual,saits,matched_native,saits,576,2000,-7.199397084614418,-2.669762951470413,6,24,19
+published Q50 vs stock_native,published_Q50,saits,stock_native,saits,576,2000,-10.207097218352288,-4.113115769509013,6,24,19
+published Q50 vs stock_plain,published_Q50,saits,stock_plain,saits,576,2000,-12.35470855667419,-1.7776023939893304,6,24,19
+matched dual vs matched native,matched_dual,brits,matched_native,brits,576,2000,-5.151675136288911,-0.10379306614143155,6,24,19
+published Q50 vs stock_native,published_Q50,brits,stock_native,brits,576,2000,-10.718503327480196,-3.010761876463232,6,24,19
+published Q50 vs stock_plain,published_Q50,brits,stock_plain,brits,576,2000,-8.839977987099482,-0.9245831549859937,6,24,19
+matched dual vs matched native,matched_dual,oracle,matched_native,oracle,576,2000,-6.477137294676767,-1.3180474929900878,6,24,19
+published Q50 vs stock_native,published_Q50,oracle,stock_native,oracle,576,2000,-11.924391170786127,-4.149144548995522,6,24,19
+published Q50 vs stock_plain,published_Q50,oracle,stock_plain,oracle,576,2000,-43.32440755217342,-18.993026255954398,6,24,19
+saits vs linear,stock_native,saits,stock_native,linear,576,2000,-0.04553738083009129,1.181302245760241,6,24,19
+brits vs linear,stock_native,brits,stock_native,linear,576,2000,0.680860314361353,1.7028786497253319,6,24,19
+oracle vs linear,stock_native,oracle,stock_native,linear,576,2000,0.24387644783613882,1.906506435167198,6,24,19
+saits vs linear,stock_plain,saits,stock_plain,linear,576,2000,0.7759752110100093,5.1548901753832235,6,24,19
+brits vs linear,stock_plain,brits,stock_plain,linear,576,2000,0.5310557984426241,6.928963028106109,6,24,19
+oracle vs linear,stock_plain,oracle,stock_plain,linear,576,2000,10.697284231686037,21.852266696755386,6,24,19
+saits vs linear,published_Q50,saits,published_Q50,linear,576,2000,-3.210162561265181,0.39506787376166047,6,24,19
+brits vs linear,published_Q50,brits,published_Q50,linear,576,2000,-0.45017244492592146,2.6303503073629297,6,24,19
+oracle vs linear,published_Q50,oracle,published_Q50,linear,576,2000,0.37714440310586655,3.439975295186162,6,24,19
+saits vs linear,matched_native,saits,matched_native,linear,576,2000,-0.2179158981674345,0.36650819844813975,6,24,19
+brits vs linear,matched_native,brits,matched_native,linear,576,2000,0.1177898618690959,0.7437609531320242,6,24,19
+oracle vs linear,matched_native,oracle,matched_native,linear,576,2000,-0.0072741182056695886,1.1906659963965156,6,24,19
+saits vs linear,matched_dual,saits,matched_dual,linear,576,2000,-2.9107906728673267,0.561670344685641,6,24,19
+brits vs linear,matched_dual,brits,matched_dual,linear,576,2000,0.47876817813280903,3.4132535563695794,6,24,19
+oracle vs linear,matched_dual,oracle,matched_dual,linear,576,2000,0.8201176402004268,3.846207904028476,6,24,19
+matched dual vs matched native,matched_dual,linear,matched_native,linear,1152,2000,-2.7175529035512773,2.6637739156372504,3,12,10
+published Q50 vs stock_native,published_Q50,linear,stock_native,linear,1152,2000,-5.894579099771437,0.43403507536478997,3,12,10
+published Q50 vs stock_plain,published_Q50,linear,stock_plain,linear,1152,2000,-4.693999601158462,0.7824795087882711,3,12,10
+matched dual vs matched native,matched_dual,saits,matched_native,saits,1152,2000,-6.831719047667518,-2.882011426359588,3,12,10
+published Q50 vs stock_native,published_Q50,saits,stock_native,saits,1152,2000,-10.558692745146782,-4.0667135603662725,3,12,10
+published Q50 vs stock_plain,published_Q50,saits,stock_plain,saits,1152,2000,-12.308874163918102,-1.7651571167241586,3,12,10
+matched dual vs matched native,matched_dual,brits,matched_native,brits,1152,2000,-4.817228192648567,-0.16569858117979197,3,12,10
+published Q50 vs stock_native,published_Q50,brits,stock_native,brits,1152,2000,-10.586237275652376,-3.2971539196165236,3,12,10
+published Q50 vs stock_plain,published_Q50,brits,stock_plain,brits,1152,2000,-7.75824927024823,-1.4826328306310255,3,12,10
+matched dual vs matched native,matched_dual,oracle,matched_native,oracle,1152,2000,-6.301624596236092,-1.3883215971130616,3,12,10
+published Q50 vs stock_native,published_Q50,oracle,stock_native,oracle,1152,2000,-12.226309298280768,-3.7775521441870543,3,12,10
+published Q50 vs stock_plain,published_Q50,oracle,stock_plain,oracle,1152,2000,-44.37036412616069,-18.73915242109985,3,12,10
+saits vs linear,stock_native,saits,stock_native,linear,1152,2000,0.06762052181595826,1.1547990221592919,3,12,10
+brits vs linear,stock_native,brits,stock_native,linear,1152,2000,0.8851725867195194,1.636875884507284,3,12,10
+oracle vs linear,stock_native,oracle,stock_native,linear,1152,2000,0.23584300305594136,1.797453573632058,3,12,10
+saits vs linear,stock_plain,saits,stock_plain,linear,1152,2000,0.5696592511489905,5.399198847366115,3,12,10
+brits vs linear,stock_plain,brits,stock_plain,linear,1152,2000,0.022954445310165727,6.895546734929238,3,12,10
+oracle vs linear,stock_plain,oracle,stock_plain,linear,1152,2000,10.73953575077213,22.358282102623573,3,12,10
+saits vs linear,published_Q50,saits,published_Q50,linear,1152,2000,-3.260408766099579,0.4512448814942628,3,12,10
+brits vs linear,published_Q50,brits,published_Q50,linear,1152,2000,-0.5014991633618712,2.6006108358658095,3,12,10
+oracle vs linear,published_Q50,oracle,published_Q50,linear,1152,2000,0.54728085013586,3.486430800306726,3,12,10
+saits vs linear,matched_native,saits,matched_native,linear,1152,2000,-0.142810416397271,0.3691077038399388,3,12,10
+brits vs linear,matched_native,brits,matched_native,linear,1152,2000,0.13329649201919147,0.7248982769497201,3,12,10
+oracle vs linear,matched_native,oracle,matched_native,linear,1152,2000,-0.01304425631230288,1.3581157667561394,3,12,10
+saits vs linear,matched_dual,saits,matched_dual,linear,1152,2000,-2.86914035045813,0.6639802474391502,3,12,10
+brits vs linear,matched_dual,brits,matched_dual,linear,1152,2000,0.49617776586283663,3.3529516440001332,3,12,10
+oracle vs linear,matched_dual,oracle,matched_dual,linear,1152,2000,1.0108234358680974,3.7910018636881073,3,12,10

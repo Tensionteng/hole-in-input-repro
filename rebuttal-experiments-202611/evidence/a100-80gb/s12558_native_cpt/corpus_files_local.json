@@ -1,0 +1,142 @@
+{
+  "repo": "autogluon/chronos_datasets",
+  "revision": "eeecad0b82a8c237e212ce6f8d1abecb513e2cec",
+  "files": [
+    {
+      "path": "taxi_1h/train-00000-of-00001.parquet",
+      "size": 2265297
+    },
+    {
+      "path": "taxi_30min/train-00000-of-00001.parquet",
+      "size": 4541244
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00000-of-00020.parquet",
+      "size": 415665733
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00001-of-00020.parquet",
+      "size": 415655236
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00002-of-00020.parquet",
+      "size": 415665058
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00003-of-00020.parquet",
+      "size": 415647630
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00004-of-00020.parquet",
+      "size": 415668435
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00005-of-00020.parquet",
+      "size": 415646019
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00006-of-00020.parquet",
+      "size": 415668933
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00007-of-00020.parquet",
+      "size": 415657790
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00008-of-00020.parquet",
+      "size": 415680675
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00009-of-00020.parquet",
+      "size": 415660879
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00010-of-00020.parquet",
+      "size": 415663185
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00011-of-00020.parquet",
+      "size": 415660644
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00012-of-00020.parquet",
+      "size": 415646151
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00013-of-00020.parquet",
+      "size": 415666664
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00014-of-00020.parquet",
+      "size": 415664253
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00015-of-00020.parquet",
+      "size": 415668925
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00016-of-00020.parquet",
+      "size": 415658045
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00017-of-00020.parquet",
+      "size": 415650878
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00018-of-00020.parquet",
+      "size": 415672659
+    },
+    {
+      "path": "training_corpus/kernel_synth_1m/train-00019-of-00020.parquet",
+      "size": 415671576
+    },
+    {
+      "path": "uber_tlc_daily/train-00000-of-00001.parquet",
+      "size": 84747
+    },
+    {
+      "path": "uber_tlc_hourly/train-00000-of-00001.parquet",
+      "size": 1878515
+    },
+    {
+      "path": "ushcn_daily/train-00000-of-00003.parquet",
+      "size": 73601936
+    },
+    {
+      "path": "ushcn_daily/train-00001-of-00003.parquet",
+      "size": 75196807
+    },
+    {
+      "path": "ushcn_daily/train-00002-of-00003.parquet",
+      "size": 72291147
+    },
+    {
+      "path": "wiki_daily_100k/train-00000-of-00005.parquet",
+      "size": 116082250
+    },
+    {
+      "path": "wiki_daily_100k/train-00001-of-00005.parquet",
+      "size": 118924994
+    },
+    {
+      "path": "wiki_daily_100k/train-00002-of-00005.parquet",
+      "size": 119863715
+    },
+    {
+      "path": "wiki_daily_100k/train-00003-of-00005.parquet",
+      "size": 118411976
+    },
+    {
+      "path": "wiki_daily_100k/train-00004-of-00005.parquet",
+      "size": 119271098
+    },
+    {
+      "path": "wind_farms_daily/train-00000-of-00001.parquet",
+      "size": 598834
+    },
+    {
+      "path": "wind_farms_hourly/train-00000-of-00001.parquet",
+      "size": 12333116
+    }
+  ]
+}

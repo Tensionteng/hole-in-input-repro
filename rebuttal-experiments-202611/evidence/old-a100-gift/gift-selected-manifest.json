@@ -1,0 +1,222 @@
+{
+  "repo": "Salesforce/GiftEval",
+  "revision": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+  "files": [
+    {
+      "type": "file",
+      "oid": "86b68157de7005f563086fa1605e23aa6a20f5fc",
+      "size": 302478560,
+      "lfs": {
+        "oid": "6100880c2d57ecbfa8bcfc4aa2578c2c98cc68dbe8249c4cbff4e3e291064ff6",
+        "size": 302478560,
+        "pointerSize": 134
+      },
+      "xetHash": "f86cf7c319c81f5798ba283400b89e381a54636c65557f8d51bde757edf521b7",
+      "path": "bitbrains_fast_storage/5T/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "9615ff56b0421a624489171e8d60ae4c512318c6",
+      "size": 1220,
+      "path": "bitbrains_fast_storage/5T/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "fdf7b8dbae42bc2b2268309211f544e9dfcb5185",
+      "size": 250,
+      "path": "bitbrains_fast_storage/5T/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "a427c7e0d1f109ec45bb59ecdcc636f9ae7a48ba",
+      "size": 120987992,
+      "lfs": {
+        "oid": "7aa85eeb0be4086161e88ca3bcf0b2e3f66728bbb30fff203f21db945de96cb3",
+        "size": 120987992,
+        "pointerSize": 134
+      },
+      "xetHash": "07fd7528b2a2c5df87e6892c2c18ce962bb2fab437512c62cd2a5b6ccc478200",
+      "path": "bitbrains_rnd/5T/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "e9a42696da3019e6fbe5e992e854351900cdc877",
+      "size": 1210,
+      "path": "bitbrains_rnd/5T/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "de2625343a560c76212831c5afed87db48f6f68a",
+      "size": 250,
+      "path": "bitbrains_rnd/5T/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "140c54694f5a8c0e35155a99160da02811ac416f",
+      "size": 615736,
+      "lfs": {
+        "oid": "78ea2e9ed786061c2c2c723f265bd61dcba8b316a0a6b9d39366ccf1ca26245a",
+        "size": 615736,
+        "pointerSize": 131
+      },
+      "xetHash": "24582b317d0def70417e78b7fab5f50b5d8499c489a1875d2b405af6ea15337f",
+      "path": "car_parts_with_missing/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "6dde1ac483a78db1adcc029f84b1743aaa0819fa",
+      "size": 896,
+      "path": "car_parts_with_missing/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "cd763fa25a6a076942b79c000185a91f71aaa1cd",
+      "size": 250,
+      "path": "car_parts_with_missing/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "8a1e2f1ec0a1168e9e2d6903a543f8912f0c5801",
+      "size": 51905744,
+      "lfs": {
+        "oid": "0d3146c6291665126efdf87d0fe92356027d911017afaf956c17627d109b628b",
+        "size": 51905744,
+        "pointerSize": 133
+      },
+      "xetHash": "bdf26b124609fd89b16495f1b79a59b12793161be4e3d15c3daaf65a7e0a8c91",
+      "path": "electricity/H/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "f2a48f758c9d51e9e670e9490a02a6306bdcab93",
+      "size": 892,
+      "path": "electricity/H/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "a61e943bdd121a6d726b3968a562efb1d5432d8d",
+      "size": 250,
+      "path": "electricity/H/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "6328adf2fd90625ba4c33631cd107ca7bde47fe2",
+      "size": 865936,
+      "lfs": {
+        "oid": "62312a9c3a21f52682081a79ae702950f7f6ec984df4f385336329b9238ca156",
+        "size": 865936,
+        "pointerSize": 131
+      },
+      "xetHash": "d019b4c32f314f53a4267bfbfa175aea423b7b3e829b0a95ed24e83bc7bdd4e2",
+      "path": "hierarchical_sales/D/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "cc2a9a775ba74ddd5da92857a759e999f84be285",
+      "size": 893,
+      "path": "hierarchical_sales/D/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "b715ba73e684652399eeae2168be09504c1515a9",
+      "size": 250,
+      "path": "hierarchical_sales/D/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "a74e09fe8057a7735dbb856cc710d34a21960d61",
+      "size": 739120,
+      "lfs": {
+        "oid": "e05536806d1e723c9481c7a37d3897ed9561f92cfc7fb4b26e32657c3627ded7",
+        "size": 739120,
+        "pointerSize": 131
+      },
+      "xetHash": "507e0768e20761ba8d2c5eaaf84e8e81fc6ea94f54db192d08d6c51873fa4a34",
+      "path": "jena_weather/H/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "0370e1ce0cd960f6c7d38b9bb9dcc4479c1a6739",
+      "size": 969,
+      "path": "jena_weather/H/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "c9a298b56afc30a203f1d1f74216f3c6f576d4c7",
+      "size": 250,
+      "path": "jena_weather/H/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "c174023ee3e8a38d173a20e22eaa761f7ab09591",
+      "size": 11777128,
+      "lfs": {
+        "oid": "31f66356ac72cf3cc9e9c018689c3f5a0859f71de2daa889e8d7da3a4344f4dd",
+        "size": 11777128,
+        "pointerSize": 133
+      },
+      "xetHash": "bb0c8967a5c24136752518719786daed1679a56b88d10177ec0ccddcda696234",
+      "path": "kdd_cup_2018_with_missing/H/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "ee5a49e19fbb4cd4b2dbeef3de14fbd68faa0510",
+      "size": 904,
+      "path": "kdd_cup_2018_with_missing/H/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "ec8bf1e7508770244e2a9a333bcaf0dc71e21190",
+      "size": 250,
+      "path": "kdd_cup_2018_with_missing/H/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "d4b36c46b772a8e2cdd8addb29dde5e5fe46c652",
+      "size": 1191320,
+      "lfs": {
+        "oid": "b53da5e2af5dc2ec61a3ddd9b828eb392b60f8068bd94961d206477f4409ac6d",
+        "size": 1191320,
+        "pointerSize": 132
+      },
+      "xetHash": "f271fc080820908cc58c6b3620de8c9f219474601ada4c1eacbed8eb473f01e0",
+      "path": "restaurant/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "e8fe5aa72d5a84d7fd6db844303ec16b9a93c291",
+      "size": 886,
+      "path": "restaurant/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "19bd9251727ee7674cd12dd690752fab8882e213",
+      "size": 253,
+      "path": "restaurant/state.json"
+    },
+    {
+      "type": "file",
+      "oid": "7df57d96eace1d60dfff0162f7ccb051c37ad9e5",
+      "size": 93877208,
+      "lfs": {
+        "oid": "334ad5eb89f1995ca243bf00ef438d6edbef62ea9de5d2618e5ffecd9bf92dd0",
+        "size": 93877208,
+        "pointerSize": 133
+      },
+      "xetHash": "d954b4b04bd22aad42d55badc524804c3ccce3d0760f69e5858181dcef69af93",
+      "path": "temperature_rain_with_missing/data-00000-of-00001.arrow"
+    },
+    {
+      "type": "file",
+      "oid": "d253d951b32a83e591201621ec0bc31aaaeadbf9",
+      "size": 910,
+      "path": "temperature_rain_with_missing/dataset_info.json"
+    },
+    {
+      "type": "file",
+      "oid": "4e84feecd0ac1c1e80d6b6564b9fe51e31d6fcb4",
+      "size": 250,
+      "path": "temperature_rain_with_missing/state.json"
+    }
+  ]
+}

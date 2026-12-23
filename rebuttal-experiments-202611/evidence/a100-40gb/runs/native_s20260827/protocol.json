@@ -1,0 +1,38 @@
+{
+  "iface": "native",
+  "seed": 20260827,
+  "init": "/path/to/chronos-bolt-base",
+  "size": "base",
+  "steps": 5000,
+  "effective_batch": 1024,
+  "lr": 0.0001,
+  "warmup": 100,
+  "weight_decay": 0.01,
+  "regime": "mechdiv",
+  "clean_probability": 0.5,
+  "precision": "fp32, TF32 enabled",
+  "mode_schedule": "eval for steps 1-1000; train for 1001-5000, as released S53 code",
+  "paired_torch_seed": true,
+  "corpus": {
+    "repo": "autogluon/chronos_datasets",
+    "revision": "eeecad0b82a8c237e212ce6f8d1abecb513e2cec",
+    "retained_subsets": 24,
+    "real_subsets": 23,
+    "real_series": 386618,
+    "real_points": 4666061526,
+    "synthetic": {
+      "series": 1000000,
+      "points": 1024000000,
+      "median_len": 1024.0
+    },
+    "historical_cache_available": false,
+    "interpretation": "New paired reconstruction; matching counts do not establish historical byte identity."
+  },
+  "clean_forward_max_abs": 0.0,
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "4.57.3",
+    "chronos-forecasting": "2.3.1",
+    "numpy": "2.3.1"
+  }
+}

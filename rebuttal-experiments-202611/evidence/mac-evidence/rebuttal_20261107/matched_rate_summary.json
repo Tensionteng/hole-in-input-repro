@@ -1,0 +1,192 @@
+{
+  "anchor": {
+    "clean_mse": 11.199030026904275,
+    "ETTh1:mcar:0.3:nan": {
+      "rel": 0.978118076200203,
+      "original_rel": 0.9781180783001187,
+      "ok": true
+    },
+    "ETTh1:mnar_high:0.7:nan": {
+      "rel": 3.6670992427375446,
+      "original_rel": 3.6670992472968447,
+      "ok": true
+    },
+    "gate": "PASS"
+  },
+  "meta": {
+    "track": "S11 linear probes on bolt encoder hidden states",
+    "model": "amazon/chronos-bolt-base (fp32)",
+    "seed": 20250810,
+    "train_seed": 20250821,
+    "L": 512,
+    "H": 96,
+    "patch": 16,
+    "n_patch": 32,
+    "n_hidden": 13,
+    "layer_convention": "0 = embedding output, l = encoder block l, 12 = final LayerNorm output; REG position dropped",
+    "windows_test": 300,
+    "windows_train": 300,
+    "mechanisms": [
+      "mcar",
+      "block",
+      "mnar_high"
+    ],
+    "rates": [
+      0.3,
+      0.7
+    ],
+    "fill": "bolt native nan",
+    "probe": "PCA(64)+Ridge(alpha=1.0)",
+    "target_space": "clean-window instance-norm z; *_ms = corrupted-window z",
+    "min_train": 200,
+    "min_test": 50,
+    "mask_protocol": "Exactly ceil(p*512) missing per channel: uniform fixed-count random; 24-point random block placements with final new segment truncated; rank-high censoring. Rates 154/512 and 359/512. Original S11 windows/probe/scaling; helper reconstructed from S5 and anchor checked.",
+    "chronos_version": "2.3.1"
+  },
+  "rows": [
+    {
+      "dataset": "ETTh1",
+      "config": "mcar:0.3",
+      "actual_rate": 0.30078125,
+      "original_actual_rate": 0.3004627046130952,
+      "full_test_patches": 0,
+      "full_R2_0": null,
+      "full_R2_6": null,
+      "full_R2_12": null,
+      "old_full_R2_12": null,
+      "part_R2_12": 0.6588082185082549
+    },
+    {
+      "dataset": "ETTh1",
+      "config": "mcar:0.7",
+      "actual_rate": 0.701171875,
+      "original_actual_rate": 0.6994773065476191,
+      "full_test_patches": 489,
+      "full_R2_0": -0.0007326248960199955,
+      "full_R2_6": 0.5293595095683288,
+      "full_R2_12": 0.4974268494702273,
+      "old_full_R2_12": 0.4734698620586614,
+      "part_R2_12": 0.7360047529254566
+    },
+    {
+      "dataset": "ETTh1",
+      "config": "block:0.3",
+      "actual_rate": 0.30078125,
+      "original_actual_rate": 0.25001953125,
+      "full_test_patches": 18047,
+      "full_R2_0": -0.00027699747911191785,
+      "full_R2_6": 0.548494283071899,
+      "full_R2_12": 0.5244500034424355,
+      "old_full_R2_12": 0.5181646410491311,
+      "part_R2_12": 0.49051034272480765
+    },
+    {
+      "dataset": "ETTh1",
+      "config": "block:0.7",
+      "actual_rate": 0.701171875,
+      "original_actual_rate": 0.5091629464285714,
+      "full_test_patches": 62707,
+      "full_R2_0": -3.372838854054372e-05,
+      "full_R2_6": 0.3840036093221111,
+      "full_R2_12": 0.37067463354781793,
+      "old_full_R2_12": 0.4558907604041512,
+      "part_R2_12": 0.42346036496182626
+    },
+    {
+      "dataset": "ETTh1",
+      "config": "mnar_high:0.3",
+      "actual_rate": 0.30078125,
+      "original_actual_rate": 0.30078125,
+      "full_test_patches": 1758,
+      "full_R2_0": -0.1288916571766756,
+      "full_R2_6": 0.14574248482736007,
+      "full_R2_12": 0.09733815873865537,
+      "old_full_R2_12": 0.09047181746592736,
+      "part_R2_12": 0.22384063487169292
+    },
+    {
+      "dataset": "ETTh1",
+      "config": "mnar_high:0.7",
+      "actual_rate": 0.701171875,
+      "original_actual_rate": 0.701171875,
+      "full_test_patches": 13108,
+      "full_R2_0": -0.004802886737309331,
+      "full_R2_6": 0.05996789129806024,
+      "full_R2_12": 0.053857943518052176,
+      "old_full_R2_12": 0.05208701850195219,
+      "part_R2_12": 0.3230974393096423
+    },
+    {
+      "dataset": "weather",
+      "config": "mcar:0.3",
+      "actual_rate": 0.30078125,
+      "original_actual_rate": 0.30009827628968255,
+      "full_test_patches": 0,
+      "full_R2_0": null,
+      "full_R2_6": null,
+      "full_R2_12": null,
+      "old_full_R2_12": null,
+      "part_R2_12": 0.8944313366199576
+    },
+    {
+      "dataset": "weather",
+      "config": "mcar:0.7",
+      "actual_rate": 0.701171875,
+      "original_actual_rate": 0.6998809523809524,
+      "full_test_patches": 1327,
+      "full_R2_0": -7.016890415445509e-05,
+      "full_R2_6": 0.8181259135641743,
+      "full_R2_12": 0.8022203228391,
+      "old_full_R2_12": 0.7920839531459625,
+      "part_R2_12": 0.919290887834661
+    },
+    {
+      "dataset": "weather",
+      "config": "block:0.3",
+      "actual_rate": 0.30078125,
+      "original_actual_rate": 0.24956845238095238,
+      "full_test_patches": 54466,
+      "full_R2_0": -1.54792328954656e-05,
+      "full_R2_6": 0.7123045055434434,
+      "full_R2_12": 0.7055372101544862,
+      "old_full_R2_12": 0.7176670203423113,
+      "part_R2_12": 0.7927163323873461
+    },
+    {
+      "dataset": "weather",
+      "config": "block:0.7",
+      "actual_rate": 0.701171875,
+      "original_actual_rate": 0.5091356646825397,
+      "full_test_patches": 188256,
+      "full_R2_0": -1.526109371474682e-05,
+      "full_R2_6": 0.4995908743046299,
+      "full_R2_12": 0.49319118192465095,
+      "old_full_R2_12": 0.6115331195622953,
+      "part_R2_12": 0.7525545984998241
+    },
+    {
+      "dataset": "weather",
+      "config": "mnar_high:0.3",
+      "actual_rate": 0.30078125,
+      "original_actual_rate": 0.30078125,
+      "full_test_patches": 38119,
+      "full_R2_0": -0.0009019739149778161,
+      "full_R2_6": 0.4545481657636792,
+      "full_R2_12": 0.41296066242695784,
+      "old_full_R2_12": 0.4080793314225034,
+      "part_R2_12": 0.17360445784813094
+    },
+    {
+      "dataset": "weather",
+      "config": "mnar_high:0.7",
+      "actual_rate": 0.701171875,
+      "original_actual_rate": 0.701171875,
+      "full_test_patches": 115353,
+      "full_R2_0": -0.0016118296384697306,
+      "full_R2_6": 0.15140819554771778,
+      "full_R2_12": 0.13356829288330185,
+      "old_full_R2_12": 0.13004009933385807,
+      "part_R2_12": 0.14848913411616405
+    }
+  ]
+}

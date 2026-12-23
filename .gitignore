@@ -18,3 +18,6 @@ corpus_cache/
 # verifier-referenced logs
 !experiments/s19_mnarunmask/s19_smoke.log
 !experiments/s36_models/log_4.log
+
+# sanitized rebuttal evidence logs
+!rebuttal-experiments-202611/**/*.log

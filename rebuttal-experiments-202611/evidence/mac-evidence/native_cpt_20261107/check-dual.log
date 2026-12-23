@@ -1,0 +1,6 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+GATE G2 encode replica vs stock (random init): max|diff|=0.000e+00
+/path/to/rebuttal-experiments-202611/evidence/mac-evidence/native_cpt_20261107/run_cpt.py:62: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  batch=1024, updates=3, finite_loss=float(loss),
+RUNTIME_CHECK_COMPLETE {"native_vs_official_max_abs": 0.0, "clean_forward_max_abs": 0.0, "batch": 1024, "updates": 3, "finite_loss": 0.3090294301509857, "peak_memory_gb": 32.959158272, "seconds_per_step": 0.5224907823527852, "purpose": "Runtime and native-interface verification only; not an experimental result"}

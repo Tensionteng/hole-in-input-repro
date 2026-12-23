@@ -1,0 +1,30 @@
+/path/to/s12558_rate/env/lib/python3.12/site-packages/chronos/chronos_bolt.py:546: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+/path/to/s12558_rate/env/lib/python3.12/site-packages/chronos/chronos_bolt.py:546: UserWarning: We recommend keeping prediction length <= 64. The quality of longer predictions may degrade since the model is not optimized for it. 
+  warnings.warn(msg)
+ANCHOR weather clean:none:0.0 7.900581966424625e-09
+/path/to/s12558_rate/run_s5_missing.py:278: RuntimeWarning: Mean of empty slice
+  td = np.nanmean(np.where(top, err2, np.nan), axis=(1, 2))
+/path/to/s12558_rate/run_s5_missing.py:280: RuntimeWarning: Mean of empty slice
+  td_w = np.nanmean(td.reshape(nw, -1), axis=1)
+ANCHOR weather mcar:linear:0.3 6.280550524095929e-09
+ANCHOR weather block:linear:0.7 2.0581019333221207e-08
+ANCHOR weather mnar_high:linear:0.7 5.72877523197235e-10
+ANCHOR weather mnar_extreme:linear:0.7 5.243681044930781e-10
+CELL weather mcar:linear:0.1 rate 0.1015625 relMSE 0.9863048279113379
+CELL weather block:linear:0.1 rate 0.1015625 relMSE 0.9332454887602992
+CELL weather mnar_high:linear:0.1 rate 0.1015625 relMSE 0.9759596277836816
+CELL weather mnar_extreme:linear:0.1 rate 0.1015625 relMSE 0.9707915981233007
+CELL weather mcar:linear:0.3 rate 0.30078125 relMSE 0.9484921743212688
+CELL weather block:linear:0.3 rate 0.30078125 relMSE 0.908157532556357
+CELL weather mnar_high:linear:0.3 rate 0.30078125 relMSE 1.1666307000375622
+CELL weather mnar_extreme:linear:0.3 rate 0.30078125 relMSE 1.0201524263292856
+CELL weather mcar:linear:0.5 rate 0.5 relMSE 0.8967994916742874
+CELL weather block:linear:0.5 rate 0.5 relMSE 1.0960750505554762
+CELL weather mnar_high:linear:0.5 rate 0.5 relMSE 1.2901331012728001
+CELL weather mnar_extreme:linear:0.5 rate 0.5 relMSE 1.0245660608936704
+CELL weather mcar:linear:0.7 rate 0.701171875 relMSE 0.8874242596750164
+CELL weather block:linear:0.7 rate 0.701171875 relMSE 2.031367820928744
+CELL weather mnar_high:linear:0.7 rate 0.701171875 relMSE 1.3288903470376883
+CELL weather mnar_extreme:linear:0.7 rate 0.701171875 relMSE 1.015250856117983
+COMPLETE weather 16

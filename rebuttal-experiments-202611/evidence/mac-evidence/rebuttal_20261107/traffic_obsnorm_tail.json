@@ -1,0 +1,213 @@
+{
+  "dataset": "traffic",
+  "cell": "mnar_high|0.7|1.0",
+  "eligible_rows": 258528,
+  "unique_window_channel_pairs": 258528,
+  "finite": {
+    "native": true,
+    "dual": true,
+    "dual_obsnorm": true
+  },
+  "negative_mse": {
+    "native": 0,
+    "dual": 0,
+    "dual_obsnorm": 0
+  },
+  "raw_mse": {
+    "native": {
+      "mean": 0.0018942377876506014,
+      "median": 0.00098445697221905,
+      "q90": 0.00465024239383638,
+      "q95": 0.00656555031891912,
+      "q99": 0.012474067602306666,
+      "q999": 0.03305327681079504,
+      "max": 0.07184872776269913
+    },
+    "dual": {
+      "mean": 0.0012209601641047796,
+      "median": 0.0006167203828226775,
+      "q90": 0.0028625541832298053,
+      "q95": 0.004172439221292734,
+      "q99": 0.008817918347194847,
+      "q999": 0.025266112528741343,
+      "max": 0.09758982062339783
+    },
+    "dual_obsnorm": {
+      "mean": 1.9635411233368179,
+      "median": 0.844463586807251,
+      "q90": 5.546107864379883,
+      "q95": 7.535742831230162,
+      "q99": 11.748923339843753,
+      "q999": 20.406009946823115,
+      "max": 31.606870651245117
+    }
+  },
+  "clean_denominator": {
+    "native": {
+      "min": 4.178673407295719e-08,
+      "zero": 0,
+      "negative": 0,
+      "nonfinite": 0
+    },
+    "dual": {
+      "min": 4.9467068663489044e-08,
+      "zero": 0,
+      "negative": 0,
+      "nonfinite": 0
+    },
+    "dual_obsnorm": {
+      "min": 3.2560315332830214e-08,
+      "zero": 0,
+      "negative": 0,
+      "nonfinite": 0
+    }
+  },
+  "obsnorm_minus_native": {
+    "raw_mean_difference": 1.9616468855491676,
+    "mean_relative_percent": 103558.63969867124,
+    "paired_win_rate": 0.09477890209184305,
+    "median_paired_delta": 0.8423139652586542,
+    "top10_positive_delta_share": 0.0005742356709538191,
+    "top1pct_positive_delta_share": 0.07797023593837067
+  },
+  "top10_by_positive_delta": [
+    {
+      "window_ordinal": 125,
+      "timeline_start": 15072,
+      "channel_id": 326,
+      "native_mse": 0.006932652555406094,
+      "dual_mse": 0.004598789382725954,
+      "obsnorm_mse": 31.606870651245117,
+      "obsnorm_clean_mse": 0.0007196770748123527,
+      "native_clean_mse": 0.0006779445102438331,
+      "delta": 31.59993799868971
+    },
+    {
+      "window_ordinal": 74,
+      "timeline_start": 14472,
+      "channel_id": 326,
+      "native_mse": 0.003238295204937458,
+      "dual_mse": 0.002347579225897789,
+      "obsnorm_mse": 30.042095184326172,
+      "obsnorm_clean_mse": 0.001672690617851913,
+      "native_clean_mse": 0.0017052236944437027,
+      "delta": 30.038856889121234
+    },
+    {
+      "window_ordinal": 50,
+      "timeline_start": 14079,
+      "channel_id": 219,
+      "native_mse": 0.006029028911143541,
+      "dual_mse": 0.0029559521935880184,
+      "obsnorm_mse": 29.6158447265625,
+      "obsnorm_clean_mse": 0.0014194631949067116,
+      "native_clean_mse": 0.0013373130932450294,
+      "delta": 29.609815697651356
+    },
+    {
+      "window_ordinal": 71,
+      "timeline_start": 14399,
+      "channel_id": 326,
+      "native_mse": 0.006993241608142853,
+      "dual_mse": 0.004594175145030022,
+      "obsnorm_mse": 29.590343475341797,
+      "obsnorm_clean_mse": 0.0005523728905245662,
+      "native_clean_mse": 0.0008023263653740287,
+      "delta": 29.583350233733654
+    },
+    {
+      "window_ordinal": 9,
+      "timeline_start": 13647,
+      "channel_id": 219,
+      "native_mse": 0.0015283147804439068,
+      "dual_mse": 0.000984093639999628,
+      "obsnorm_mse": 28.972450256347656,
+      "obsnorm_clean_mse": 0.00034941674675792456,
+      "native_clean_mse": 0.00041518709622323513,
+      "delta": 28.970921941567212
+    },
+    {
+      "window_ordinal": 80,
+      "timeline_start": 14543,
+      "channel_id": 478,
+      "native_mse": 0.00522979162633419,
+      "dual_mse": 0.00205370900221169,
+      "obsnorm_mse": 28.849231719970703,
+      "obsnorm_clean_mse": 0.0008388189016841352,
+      "native_clean_mse": 0.0006655046017840505,
+      "delta": 28.84400192834437
+    },
+    {
+      "window_ordinal": 41,
+      "timeline_start": 13969,
+      "channel_id": 219,
+      "native_mse": 0.0015739240916445851,
+      "dual_mse": 0.0015540624735876918,
+      "obsnorm_mse": 28.33993911743164,
+      "obsnorm_clean_mse": 0.0007163322297856212,
+      "native_clean_mse": 0.000666918174829334,
+      "delta": 28.338365193339996
+    },
+    {
+      "window_ordinal": 49,
+      "timeline_start": 14056,
+      "channel_id": 219,
+      "native_mse": 0.0087975412607193,
+      "dual_mse": 0.003946548793464899,
+      "obsnorm_mse": 28.126609802246094,
+      "obsnorm_clean_mse": 0.0015604798682034016,
+      "native_clean_mse": 0.0014644983457401395,
+      "delta": 28.117812260985374
+    },
+    {
+      "window_ordinal": 16,
+      "timeline_start": 13728,
+      "channel_id": 219,
+      "native_mse": 0.002834970597177744,
+      "dual_mse": 0.0014312821440398693,
+      "obsnorm_mse": 28.10470199584961,
+      "obsnorm_clean_mse": 0.00026138784596696496,
+      "native_clean_mse": 0.0002313365403097123,
+      "delta": 28.10186702525243
+    },
+    {
+      "window_ordinal": 65,
+      "timeline_start": 14280,
+      "channel_id": 326,
+      "native_mse": 0.003035226371139288,
+      "dual_mse": 0.002827427349984646,
+      "obsnorm_mse": 28.022851943969727,
+      "obsnorm_clean_mse": 0.001604139106348157,
+      "native_clean_mse": 0.0015173378633335233,
+      "delta": 28.019816717598587
+    }
+  ],
+  "top5_channels_positive_delta_share": [
+    {
+      "channel_id": 406,
+      "share": 0.008845277987679805,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 55,
+      "share": 0.007711979016553675,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 718,
+      "share": 0.005727761160612944,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 318,
+      "share": 0.005696476114449782,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 289,
+      "share": 0.005648070907407238,
+      "eligible_windows": 300
+    }
+  ],
+  "scope": "raw per-window/channel squared-error averages; no clean denominator is used in mean-MSE contrasts; repeated values are allowed, but identities are unique; overlapping windows are not independent"
+}

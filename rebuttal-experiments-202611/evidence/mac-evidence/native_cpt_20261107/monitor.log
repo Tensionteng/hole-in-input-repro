@@ -1,0 +1,469 @@
+{"state": "waiting_for_paired_training_and_evaluation", "utc": "2026-11-07T07:14:51.893839+00:00", "pair_pid": 3046786}
+{"state": "aggregating", "utc": "2026-11-07T08:09:21.939087+00:00"}
+{
+  "mix1": {
+    "zero": {
+      "cells": 72,
+      "median_cell_dual_over_native": 1.0494951230466474,
+      "median_cell_native_over_stock": 0.8113716832869731,
+      "median_cell_dual_over_stock": 0.8325024177209094,
+      "dual_cell_wins": 19,
+      "dual_window_wins": 51090,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 1.0218858423405222,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.2440554903394072,
+          "dual_cell_wins": 0,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 0.8538733870538922,
+          "dual_cell_wins": 7,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 1.1921821907391794,
+          "dual_cell_wins": 0,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 1.11035478109561,
+          "dual_cell_wins": 0,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 0.9864466398852954,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 1.0655841485325421,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 0.9978556794611851,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 1.0446819473164948,
+          "dual_cell_wins": 2,
+          "cells": 8
+        }
+      }
+    },
+    "alpha0": {
+      "cells": 72,
+      "median_cell_dual_over_native": 0.9963428046567958,
+      "median_cell_native_over_stock": 1.0195666139023323,
+      "median_cell_dual_over_stock": 0.9928377933023593,
+      "dual_cell_wins": 38,
+      "dual_window_wins": 65982,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 0.9904923171899923,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.1064535610307864,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 0.9776757445620702,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 1.0135148411170785,
+          "dual_cell_wins": 3,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 1.0157031149808247,
+          "dual_cell_wins": 3,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 0.9793342809021162,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 0.9955833279115349,
+          "dual_cell_wins": 5,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 0.982405941170462,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 0.9851920341075573,
+          "dual_cell_wins": 4,
+          "cells": 8
+        }
+      }
+    },
+    "alpha0.5": {
+      "cells": 72,
+      "median_cell_dual_over_native": 0.9505428955880644,
+      "median_cell_native_over_stock": 1.0624495227685853,
+      "median_cell_dual_over_stock": 0.9861617001665259,
+      "dual_cell_wins": 51,
+      "dual_window_wins": 86340,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 0.9716392829733995,
+          "dual_cell_wins": 5,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.0626815649316539,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 1.0269696471718925,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 0.9619559722210982,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 0.9589540170310284,
+          "dual_cell_wins": 5,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 0.6451950573782197,
+          "dual_cell_wins": 7,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 0.6919836598651279,
+          "dual_cell_wins": 8,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 0.9626492674835709,
+          "dual_cell_wins": 7,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 0.8656860005451502,
+          "dual_cell_wins": 8,
+          "cells": 8
+        }
+      }
+    },
+    "alpha1": {
+      "cells": 72,
+      "median_cell_dual_over_native": 0.9819357126037802,
+      "median_cell_native_over_stock": 1.0964843720521866,
+      "median_cell_dual_over_stock": 1.0878886797785403,
+      "dual_cell_wins": 44,
+      "dual_window_wins": 76989,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 1.0204037432476147,
+          "dual_cell_wins": 2,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.0763304284469575,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 1.118910444139039,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 0.9889440369827598,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 0.9785844291791821,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 0.8002941153844141,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 0.9770736164917881,
+          "dual_cell_wins": 5,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 0.9760539824202838,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 0.7329151008385941,
+          "dual_cell_wins": 8,
+          "cells": 8
+        }
+      },
+      "relative_closure": {
+        "eligible_cells": 68,
+        "native": 0.1242179086325981,
+        "dual": 0.5477280238812232,
+        "note": "Own-clean degradation closure, not absolute-risk reduction"
+      }
+    }
+  },
+  "mix0.5": {
+    "zero": {
+      "cells": 72,
+      "median_cell_dual_over_native": 1.079444286042921,
+      "median_cell_native_over_stock": 0.8301547427418763,
+      "median_cell_dual_over_stock": 0.9147709332621801,
+      "dual_cell_wins": 12,
+      "dual_window_wins": 50331,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 1.0489335451987443,
+          "dual_cell_wins": 2,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.0907797357506999,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 1.0279063127373522,
+          "dual_cell_wins": 2,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 1.1792801808949225,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 1.1343599411421592,
+          "dual_cell_wins": 0,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 1.1110730535344908,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 1.0563878756085487,
+          "dual_cell_wins": 3,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 1.176544948084419,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 1.058423660135617,
+          "dual_cell_wins": 1,
+          "cells": 8
+        }
+      }
+    },
+    "alpha0": {
+      "cells": 72,
+      "median_cell_dual_over_native": 0.9881737235677589,
+      "median_cell_native_over_stock": 0.9836967030507673,
+      "median_cell_dual_over_stock": 0.9723208932027378,
+      "dual_cell_wins": 39,
+      "dual_window_wins": 75617,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 1.021451074577583,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.0240074088995779,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 0.9858353718809219,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 0.9927335082964557,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 1.0028162561071237,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 1.0045220649036324,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 0.9862844219813351,
+          "dual_cell_wins": 5,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 1.0053760407809507,
+          "dual_cell_wins": 3,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 0.9576742881508972,
+          "dual_cell_wins": 7,
+          "cells": 8
+        }
+      }
+    },
+    "alpha0.5": {
+      "cells": 72,
+      "median_cell_dual_over_native": 0.9529367831108342,
+      "median_cell_native_over_stock": 0.9945056136037153,
+      "median_cell_dual_over_stock": 0.9418822279338406,
+      "dual_cell_wins": 49,
+      "dual_window_wins": 86354,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 1.0020823105959469,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.0057611342473716,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 1.0597979800083976,
+          "dual_cell_wins": 2,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 0.9341277636884308,
+          "dual_cell_wins": 7,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 0.9425328565112896,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 0.7605736722138506,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 0.73544382156278,
+          "dual_cell_wins": 8,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 0.9961200366618939,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 0.7746732794806348,
+          "dual_cell_wins": 8,
+          "cells": 8
+        }
+      }
+    },
+    "alpha1": {
+      "cells": 72,
+      "median_cell_dual_over_native": 0.9730420178583021,
+      "median_cell_native_over_stock": 1.001463255543617,
+      "median_cell_dual_over_stock": 0.9745461026313665,
+      "dual_cell_wins": 45,
+      "dual_window_wins": 80558,
+      "paired_rows": 133336,
+      "by_dataset": {
+        "ETTh1": {
+          "median_cell_dual_over_native": 1.0421526928207019,
+          "dual_cell_wins": 3,
+          "cells": 8
+        },
+        "ETTm1": {
+          "median_cell_dual_over_native": 1.0068868337831518,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "weather": {
+          "median_cell_dual_over_native": 1.1998909371086088,
+          "dual_cell_wins": 1,
+          "cells": 8
+        },
+        "ETTh2": {
+          "median_cell_dual_over_native": 0.9729667251534275,
+          "dual_cell_wins": 7,
+          "cells": 8
+        },
+        "ETTm2": {
+          "median_cell_dual_over_native": 0.9595023080911276,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "electricity": {
+          "median_cell_dual_over_native": 0.8222152265028833,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "traffic": {
+          "median_cell_dual_over_native": 0.9542721484910597,
+          "dual_cell_wins": 6,
+          "cells": 8
+        },
+        "exchange": {
+          "median_cell_dual_over_native": 0.9964592985043834,
+          "dual_cell_wins": 4,
+          "cells": 8
+        },
+        "illness": {
+          "median_cell_dual_over_native": 0.6955556107583467,
+          "dual_cell_wins": 8,
+          "cells": 8
+        }
+      },
+      "relative_closure": {
+        "eligible_cells": 68,
+        "native": 0.13706763168832875,
+        "dual": 0.5941867845495541,
+        "note": "Own-clean degradation closure, not absolute-risk reduction"
+      }
+    }
+  }
+}
+{"state": "complete", "utc": "2026-11-07T08:09:22.376192+00:00", "report": "/path/to/rebuttal-experiments-202611/evidence/mac-evidence/native_cpt_20261107/RESULTS.md", "summary": "/path/to/rebuttal-experiments-202611/evidence/mac-evidence/native_cpt_20261107/summary.json"}

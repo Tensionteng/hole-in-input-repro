@@ -1,0 +1,213 @@
+{
+  "dataset": "electricity",
+  "cell": "mnar_high|0.7|1.0",
+  "eligible_rows": 95945,
+  "unique_window_channel_pairs": 95945,
+  "finite": {
+    "native": true,
+    "dual": true,
+    "dual_obsnorm": true
+  },
+  "negative_mse": {
+    "native": 0,
+    "dual": 0,
+    "dual_obsnorm": 0
+  },
+  "raw_mse": {
+    "native": {
+      "mean": 20309191.039750505,
+      "median": 9285.498046875,
+      "q90": 427811.7437500001,
+      "q95": 1502863.6000000038,
+      "q99": 21302165.439999975,
+      "q999": 5670612647.935642,
+      "max": 66420621312.0
+    },
+    "dual": {
+      "mean": 13169653.6817388,
+      "median": 7037.6220703125,
+      "q90": 327924.33125000057,
+      "q95": 1203470.7500000005,
+      "q99": 18127086.48,
+      "q999": 4491817234.431967,
+      "max": 23468734464.0
+    },
+    "dual_obsnorm": {
+      "mean": 11755935513.333696,
+      "median": 71823.578125,
+      "q90": 438836134.40000033,
+      "q95": 2445917388.800005,
+      "q99": 23621902417.91998,
+      "q999": 4229031113260.792,
+      "max": 6717066706944.0
+    }
+  },
+  "clean_denominator": {
+    "native": {
+      "min": 0.0038885390385985374,
+      "zero": 0,
+      "negative": 0,
+      "nonfinite": 0
+    },
+    "dual": {
+      "min": 0.002638203091919422,
+      "zero": 0,
+      "negative": 0,
+      "nonfinite": 0
+    },
+    "dual_obsnorm": {
+      "min": 0.003178659360855818,
+      "zero": 0,
+      "negative": 0,
+      "nonfinite": 0
+    }
+  },
+  "obsnorm_minus_native": {
+    "raw_mean_difference": 11735626322.29395,
+    "mean_relative_percent": 57784.80442339726,
+    "paired_win_rate": 0.1364010631090729,
+    "median_paired_delta": 31670.86328125,
+    "top10_positive_delta_share": 0.057737155974183454,
+    "top1pct_positive_delta_share": 0.9620935563331138
+  },
+  "top10_by_positive_delta": [
+    {
+      "window_ordinal": 74,
+      "timeline_start": 21969,
+      "channel_id": 313,
+      "native_mse": 29557194752.0,
+      "dual_mse": 13836369920.0,
+      "obsnorm_mse": 6717066706944.0,
+      "obsnorm_clean_mse": 598258880.0,
+      "native_clean_mse": 469519808.0,
+      "delta": 6687509512192.0
+    },
+    {
+      "window_ordinal": 98,
+      "timeline_start": 22425,
+      "channel_id": 313,
+      "native_mse": 37317828608.0,
+      "dual_mse": 15233345536.0,
+      "obsnorm_mse": 6690793586688.0,
+      "obsnorm_clean_mse": 892323264.0,
+      "native_clean_mse": 788096768.0,
+      "delta": 6653475758080.0
+    },
+    {
+      "window_ordinal": 101,
+      "timeline_start": 22449,
+      "channel_id": 313,
+      "native_mse": 36628770816.0,
+      "dual_mse": 17404379136.0,
+      "obsnorm_mse": 6681946750976.0,
+      "obsnorm_clean_mse": 1071774400.0,
+      "native_clean_mse": 798081920.0,
+      "delta": 6645317980160.0
+    },
+    {
+      "window_ordinal": 76,
+      "timeline_start": 21994,
+      "channel_id": 313,
+      "native_mse": 2888783872.0,
+      "dual_mse": 4617306112.0,
+      "obsnorm_mse": 6595534651392.0,
+      "obsnorm_clean_mse": 1026356224.0,
+      "native_clean_mse": 839927808.0,
+      "delta": 6592645867520.0
+    },
+    {
+      "window_ordinal": 73,
+      "timeline_start": 21945,
+      "channel_id": 313,
+      "native_mse": 29013334016.0,
+      "dual_mse": 12134666240.0,
+      "obsnorm_mse": 6611083984896.0,
+      "obsnorm_clean_mse": 610796096.0,
+      "native_clean_mse": 386188352.0,
+      "delta": 6582070650880.0
+    },
+    {
+      "window_ordinal": 105,
+      "timeline_start": 22544,
+      "channel_id": 313,
+      "native_mse": 3966672384.0,
+      "dual_mse": 6731848704.0,
+      "obsnorm_mse": 6385266851840.0,
+      "obsnorm_clean_mse": 2446984192.0,
+      "native_clean_mse": 2123738368.0,
+      "delta": 6381300179456.0
+    },
+    {
+      "window_ordinal": 106,
+      "timeline_start": 22568,
+      "channel_id": 313,
+      "native_mse": 4677694976.0,
+      "dual_mse": 4823713792.0,
+      "obsnorm_mse": 6382436745216.0,
+      "obsnorm_clean_mse": 836853888.0,
+      "native_clean_mse": 294414624.0,
+      "delta": 6377759050240.0
+    },
+    {
+      "window_ordinal": 102,
+      "timeline_start": 22475,
+      "channel_id": 313,
+      "native_mse": 5838667264.0,
+      "dual_mse": 3451613184.0,
+      "obsnorm_mse": 6382790115328.0,
+      "obsnorm_clean_mse": 1083376256.0,
+      "native_clean_mse": 957596224.0,
+      "delta": 6376951448064.0
+    },
+    {
+      "window_ordinal": 112,
+      "timeline_start": 22618,
+      "channel_id": 313,
+      "native_mse": 2320538624.0,
+      "dual_mse": 4668527104.0,
+      "obsnorm_mse": 6376365490176.0,
+      "obsnorm_clean_mse": 712071232.0,
+      "native_clean_mse": 508886144.0,
+      "delta": 6374044951552.0
+    },
+    {
+      "window_ordinal": 78,
+      "timeline_start": 22039,
+      "channel_id": 313,
+      "native_mse": 4328598528.0,
+      "dual_mse": 5865068544.0,
+      "obsnorm_mse": 6344303181824.0,
+      "obsnorm_clean_mse": 894347648.0,
+      "native_clean_mse": 576756544.0,
+      "delta": 6339974583296.0
+    }
+  ],
+  "top5_channels_positive_delta_share": [
+    {
+      "channel_id": 313,
+      "share": 0.8957003751487834,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 167,
+      "share": 0.020500553678268175,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 155,
+      "share": 0.013933673329077004,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 236,
+      "share": 0.009149548003305386,
+      "eligible_windows": 300
+    },
+    {
+      "channel_id": 315,
+      "share": 0.007377055890381148,
+      "eligible_windows": 300
+    }
+  ],
+  "scope": "raw per-window/channel squared-error averages; no clean denominator is used in mean-MSE contrasts; repeated values are allowed, but identities are unique; overlapping windows are not independent"
+}

@@ -1,0 +1,61 @@
+CORPUS_WAIT 75 files 28239674898 bytes
+CORPUS_WAIT 74 files 28237409601 bytes
+CORPUS_WAIT 73 files 28232868357 bytes
+CORPUS_WAIT 72 files 27755315369 bytes
+CORPUS_WAIT 71 files 27287992837 bytes
+CORPUS_WAIT 63 files 23655835210 bytes
+CORPUS_WAIT 62 files 23178313980 bytes
+CORPUS_WAIT 60 files 22223278430 bytes
+CORPUS_WAIT 59 files 21745644153 bytes
+CORPUS_WAIT 58 files 21268016646 bytes
+CORPUS_WAIT 57 files 20852361410 bytes
+CORPUS_WAIT 56 files 20374690082 bytes
+CORPUS_WAIT 55 files 19897017973 bytes
+CORPUS_WAIT 54 files 19419344685 bytes
+CORPUS_WAIT 53 files 18941673950 bytes
+CORPUS_WAIT 52 files 18464002247 bytes
+CORPUS_WAIT 51 files 17986330745 bytes
+CORPUS_WAIT 49 files 17403966969 bytes
+CORPUS_WAIT 48 files 16926303012 bytes
+CORPUS_WAIT 45 files 15679296635 bytes
+CORPUS_WAIT 43 files 14847969912 bytes
+CORPUS_WAIT 42 files 14370295630 bytes
+CORPUS_WAIT 41 files 13892624459 bytes
+CORPUS_WAIT 38 files 13061207024 bytes
+CORPUS_WAIT 35 files 12166047624 bytes
+CORPUS_WAIT 32 files 11137283021 bytes
+CORPUS_WAIT 30 files 10989795067 bytes
+CORPUS_WAIT 28 files 10158490871 bytes
+CORPUS_WAIT 26 files 9265146711 bytes
+CORPUS_WAIT 23 files 7894195591 bytes
+CORPUS_WAIT 21 files 7062851356 bytes
+CORPUS_WAIT 20 files 6589769989 bytes
+CORPUS_WAIT 18 files 6058026860 bytes
+CORPUS_WAIT 16 files 5601770951 bytes
+CORPUS_WAIT 14 files 4708984563 bytes
+CORPUS_WAIT 11 files 4351437774 bytes
+CORPUS_WAIT 9 files 3878265436 bytes
+CORPUS_WAIT 5 files 2029599094 bytes
+CORPUS_WAIT 3 files 1074268838 bytes
+CORPUS_WAIT 2 files 955343844 bytes
+CORPUS_WAIT 1 files 477672158 bytes
+CORPUS_WAIT 0 files 0 bytes
+CORPUS_READY {
+  "repo": "autogluon/chronos_datasets",
+  "revision": "eeecad0b82a8c237e212ce6f8d1abecb513e2cec",
+  "retained_subsets": 24,
+  "real_subsets": 23,
+  "real_series": 386618,
+  "real_points": 4666061526,
+  "synthetic": {
+    "series": 1000000,
+    "points": 1024000000,
+    "median_len": 1024.0
+  },
+  "historical_cache_available": false,
+  "interpretation": "New paired reconstruction; matching counts do not establish historical byte identity."
+}
+
+LANE_COMPLETE dual
+LANE_COMPLETE native
+PAIR_COMPLETE
