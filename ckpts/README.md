@@ -1,8 +1,8 @@
 # Trained checkpoints
 
-Trained checkpoints are published on Hugging Face (the namespace is withheld
-during double-blind review and restored at camera-ready). Stock (vanilla)
-checkpoints are **not** mirrored; use the official releases:
+Trained checkpoints are published at
+**[tensionteng/hole-in-input-ckpts](https://huggingface.co/tensionteng/hole-in-input-ckpts)**.
+Stock (vanilla) checkpoints are **not** mirrored; use the official releases:
 
 - `amazon/chronos-bolt-{tiny,mini,small,base}`, `amazon/chronos-t5-*`,
   `amazon/chronos-2`

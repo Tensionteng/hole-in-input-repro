@@ -36,9 +36,10 @@ continued-pretraining (CPT) recipe restores the use of repaired values.
 4. **Rerun the training.** The CPT retrofit, the +5k no-missingness control,
    the within-family factorial arms and the trust-arena arms are trained by
    scripts in `s45_pretrain`, `s60_c2retrofit`, `s61_m2retrofit`,
-   `s65_fairbudget`, `s69_arena`. Trained checkpoints are published on
-   Hugging Face (see `ckpts/README.md`); the headline WiSE-FT arms can also be
-   synthesized locally as `0.5 * CPT + 0.5 * stock`.
+   `s65_fairbudget`, `s69_arena`. Trained checkpoints are published at
+   **[tensionteng/hole-in-input-ckpts](https://huggingface.co/tensionteng/hole-in-input-ckpts)**;
+   see `ckpts/README.md` for the inventory. The headline WiSE-FT arms can also
+   be synthesized locally as `0.5 * CPT + 0.5 * stock`.
 5. **Inspect additional controlled evaluations.** These are integrated into
    the corresponding experiment rounds:
    - `experiments/s45_pretrain/matched_cpt/` — three native/dual CPT pairs,
