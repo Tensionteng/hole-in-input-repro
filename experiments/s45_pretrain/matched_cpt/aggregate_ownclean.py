@@ -20,13 +20,15 @@ def main():
     root = Path(__file__).resolve().parent
     with (root / "cells.csv").open(newline="") as stream:
         rows = list(csv.DictReader(stream))
-    summary = json.loads((root / "summary.json").read_text())
-    clean_rows = summary["clean_by_seed"]
+    stock_summary = json.loads((root / "evaluation" / "stock" / "summary.json").read_text())
 
     values = defaultdict(dict)
     clean_changes = defaultdict(dict)
     for seed in SEEDS:
         for arm in ARMS:
+            arm_summary = stock_summary if arm == "stock" else json.loads(
+                (root / "evaluation" / f"{arm}_s{seed}_mix0.5" / "summary.json").read_text()
+            )
             for fill, label in FILLS.items():
                 per_dataset = []
                 for dataset in DATASETS:
@@ -43,13 +45,12 @@ def main():
                     assert len(selected) == len(MECHANISMS), (seed, arm, dataset, fill)
                     per_dataset.append(statistics.median(selected))
                 values[(seed, arm)][label] = statistics.median(per_dataset)
-            ratios = [
-                row["ratio_over_stock"]
-                for row in clean_rows
-                if row["seed"] == seed and row["mix"] == 0.5 and row["arm"] == arm
-            ]
             if arm != "stock":
-                assert len(ratios) == len(DATASETS)
+                ratios = [
+                    arm_summary["synthetic"][dataset]["clean"]["absolute_median"]
+                    / stock_summary["synthetic"][dataset]["clean"]["absolute_median"]
+                    for dataset in DATASETS
+                ]
                 clean_changes[(seed, arm)]["clean_change_pct"] = 100 * (statistics.median(ratios) - 1)
 
     for fill in FILLS.values():
@@ -85,7 +86,7 @@ def main():
             "datasets": list(DATASETS),
             "mechanisms": list(MECHANISMS),
             "own_clean_aggregation": "Per dataset: median of four mechanism-specific per-window median own-clean relMSE values; overall: median of nine dataset values.",
-            "clean_change_aggregation": "Median of nine per-dataset mean clean-MSE ratios against stock, reported as percentage change.",
+            "clean_change_aggregation": "Median of nine per-dataset median clean-MSE ratios against stock, reported as percentage change.",
             "seed_summary": "Mean and sample standard deviation across three paired training seeds.",
         },
         "stock_anchor": {label: values[(SEEDS[0], "stock")][label] for label in FILLS.values()},
