@@ -1,7 +1,7 @@
 # hole-in-input-repro
 
 Reproduction package for **"Do Time Series Foundation Models Use Imputed Values?"**
-(ICLR 2027 submission, under double-blind review).
+(ICLR 2027).
 
 The paper studies the *missingness interface* of time series foundation models
 (TSFMs): what a model actually reads at a declared missing position, why that
@@ -39,12 +39,19 @@ continued-pretraining (CPT) recipe restores the use of repaired values.
    `s65_fairbudget`, `s69_arena`. Trained checkpoints are published on
    Hugging Face (see `ckpts/README.md`); the headline WiSE-FT arms can also be
    synthesized locally as `0.5 * CPT + 0.5 * stock`.
-5. **Inspect the November rebuttal controls.** The
-   `rebuttal-experiments-202611/` archive contains the matched-CPT,
-   exact-count, full-channel, recorded-gap and final-CPT SAITS/BRITS records,
-   including retained per-window errors and a standard-library reanalysis of
-   the matched-CPT own-clean metrics. Its README documents protocols, result
-   locations and unavailable original inputs.
+5. **Inspect additional controlled evaluations.** These are integrated into
+   the corresponding experiment rounds:
+   - `experiments/s45_pretrain/matched_cpt/` — three native/dual CPT pairs,
+     paired cells, GIFT comparisons and an own-clean aggregation script.
+   - `experiments/s05_characterization/exact_count/` and
+     `experiments/s70_rcprobe/exact_count/` — exact-count forecast and
+     encoder-probe controls.
+   - `experiments/s37_capbreadth/full_channel/` — full-channel frozen-adapter
+     evaluation; fixed 44-cell normalization summaries are in the parent round.
+   - `experiments/s64_bench3/recorded_gap/` — same-fill, native-path and
+     validation-selected recorded-gap comparisons with uncertainty outputs.
+   - `experiments/s42_end2end/final_cpt/` — final-CPT SAITS/BRITS training and
+     identical-fill forecaster evaluation.
 
 ## Layout
 
@@ -58,9 +65,6 @@ continued-pretraining (CPT) recipe restores the use of repaired values.
     `claims_*.json` (values the verifiers assert).
   - `manifest.json` (repo root) maps each paper claim to its source
     checkpoint, result JSON and generator/verifier.
-- `rebuttal-experiments-202611/` — independently scoped rebuttal source,
-  protocols and result arrays; see its README for the experiment map and
-  archive-specific data boundaries.
 - `data/` — dataset fetch/prep scripts only (no corpora in git).
 - `paper/iclr2026/figures/` — figure/table generators plus
   `dataset_counts.json` and `counts.tex`, so the audit scripts run unmodified.
@@ -69,16 +73,17 @@ continued-pretraining (CPT) recipe restores the use of repaired values.
 
 ## Results policy
 
-- Per-window arrays (`"w"` and similar) are stripped from result JSONs above 8
-  MB so that every file stays browsable on the anonymous mirror; every
-  aggregate the paper relies on (median/mean/closure inputs) is preserved.
-  Window-paired bootstrap recomputation therefore needs the full arrays, which
-  will be published alongside the checkpoints at camera-ready.
+- Historical result JSONs above 8 MB have per-window arrays stripped so that
+  every file stays browsable; their reported aggregates are preserved. Where
+  original arrays are unavailable, the notes distinguish later controlled
+  replays from historical runs rather than treating them as recovered output.
+- The controlled-evaluation directories listed above retain saved per-window
+  errors and window/channel identities where available. They do not include
+  input datasets, training corpora, model weights or optimizer states.
 - `experiments/s20_textprompt/s20_results.json` (236 MB) is excluded from git
   via `.gitignore`; it is not referenced by any paper claim.
 - `s07_component_attrib` keeps its full per-window arrays (44 MB, kept by
-  decision); files above 8 MB are not rendered by the anonymous mirror and
-  become browsable at camera-ready.
+  decision).
 
 ## Environment
 

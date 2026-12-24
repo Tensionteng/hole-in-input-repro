@@ -1,0 +1,1619 @@
+{
+  "dataset": "ETTh1",
+  "seed": 20261109,
+  "channels": 7,
+  "windows": 150,
+  "models": {
+    "stock_native": {
+      "mcar|0.3|linear": {
+        "mean_mse": 10.276307106018066,
+        "median_mse": 1.3246588706970215,
+        "mean_mae": 1.6729875802993774,
+        "median_own_clean_ratio": 1.01972234249115,
+        "masked_standardized_mse": 0.12779760046126545,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|oracle": {
+        "mean_mse": 10.333597183227539,
+        "median_mse": 1.3082205057144165,
+        "mean_mae": 1.6749012470245361,
+        "median_own_clean_ratio": 1.0223259925842285,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|saits": {
+        "mean_mse": 10.200927734375,
+        "median_mse": 1.3445913791656494,
+        "mean_mae": 1.6711267232894897,
+        "median_own_clean_ratio": 1.0211219787597656,
+        "masked_standardized_mse": 0.3453459374942033,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|brits": {
+        "mean_mse": 10.220611572265625,
+        "median_mse": 1.339806079864502,
+        "mean_mae": 1.6693589687347412,
+        "median_own_clean_ratio": 1.0239274501800537,
+        "masked_standardized_mse": 0.1342316250293701,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|nan": {
+        "mean_mse": 10.35606575012207,
+        "median_mse": 1.3334881067276,
+        "mean_mae": 1.6750400066375732,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30083519345238097,
+        "convention": "native NaN"
+      },
+      "mcar|0.7|linear": {
+        "mean_mse": 11.59023380279541,
+        "median_mse": 1.7501776218414307,
+        "mean_mae": 1.9139478206634521,
+        "median_own_clean_ratio": 1.2347780466079712,
+        "masked_standardized_mse": 0.32299963969171996,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|oracle": {
+        "mean_mse": 11.654646873474121,
+        "median_mse": 1.770665168762207,
+        "mean_mae": 1.9159810543060303,
+        "median_own_clean_ratio": 1.231938362121582,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|saits": {
+        "mean_mse": 11.525247573852539,
+        "median_mse": 1.6901850700378418,
+        "mean_mae": 1.895383596420288,
+        "median_own_clean_ratio": 1.2673094272613525,
+        "masked_standardized_mse": 0.6623309098549975,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|brits": {
+        "mean_mse": 11.369780540466309,
+        "median_mse": 1.715089201927185,
+        "mean_mae": 1.8811894655227661,
+        "median_own_clean_ratio": 1.238063097000122,
+        "masked_standardized_mse": 0.25200804433190455,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|nan": {
+        "mean_mse": 11.749155044555664,
+        "median_mse": 1.8418469429016113,
+        "mean_mae": 1.9208101034164429,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.6982384672619047,
+        "convention": "native NaN"
+      },
+      "block|0.3|linear": {
+        "mean_mse": 10.819526672363281,
+        "median_mse": 1.2044886350631714,
+        "mean_mae": 1.6631615161895752,
+        "median_own_clean_ratio": 1.00606369972229,
+        "masked_standardized_mse": 1.3078422257521958,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|oracle": {
+        "mean_mse": 10.703369140625,
+        "median_mse": 1.2124035358428955,
+        "mean_mae": 1.653279185295105,
+        "median_own_clean_ratio": 1.006681203842163,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|saits": {
+        "mean_mse": 10.604791641235352,
+        "median_mse": 1.2326949834823608,
+        "mean_mae": 1.6500014066696167,
+        "median_own_clean_ratio": 1.0017660856246948,
+        "masked_standardized_mse": 0.31081483017193046,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|brits": {
+        "mean_mse": 10.658108711242676,
+        "median_mse": 1.2939698696136475,
+        "mean_mae": 1.6622666120529175,
+        "median_own_clean_ratio": 1.009202480316162,
+        "masked_standardized_mse": 0.351185672070641,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|nan": {
+        "mean_mse": 10.768820762634277,
+        "median_mse": 1.203937292098999,
+        "mean_mae": 1.6534180641174316,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.24883742559523808,
+        "convention": "native NaN"
+      },
+      "block|0.7|linear": {
+        "mean_mse": 11.0867280960083,
+        "median_mse": 1.3176093101501465,
+        "mean_mae": 1.7256911993026733,
+        "median_own_clean_ratio": 1.046149730682373,
+        "masked_standardized_mse": 1.2455244905812504,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|oracle": {
+        "mean_mse": 10.840232849121094,
+        "median_mse": 1.3049310445785522,
+        "mean_mae": 1.6932475566864014,
+        "median_own_clean_ratio": 1.028435468673706,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|saits": {
+        "mean_mse": 10.745453834533691,
+        "median_mse": 1.3272042274475098,
+        "mean_mae": 1.698056697845459,
+        "median_own_clean_ratio": 1.0420094728469849,
+        "masked_standardized_mse": 0.5353439034669794,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|brits": {
+        "mean_mse": 10.849715232849121,
+        "median_mse": 1.407302737236023,
+        "mean_mae": 1.7155570983886719,
+        "median_own_clean_ratio": 1.0600559711456299,
+        "masked_standardized_mse": 0.46136468793520485,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|nan": {
+        "mean_mse": 10.967827796936035,
+        "median_mse": 1.313530683517456,
+        "mean_mae": 1.7000139951705933,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.5075520833333333,
+        "convention": "native NaN"
+      },
+      "mnar_high|0.3|linear": {
+        "mean_mse": 12.201692581176758,
+        "median_mse": 2.1919307708740234,
+        "mean_mae": 1.9590890407562256,
+        "median_own_clean_ratio": 1.2610723972320557,
+        "masked_standardized_mse": 0.7556123415275201,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|oracle": {
+        "mean_mse": 11.894237518310547,
+        "median_mse": 1.7027838230133057,
+        "mean_mae": 1.8740296363830566,
+        "median_own_clean_ratio": 1.149583339691162,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|saits": {
+        "mean_mse": 12.54642105102539,
+        "median_mse": 2.3855350017547607,
+        "mean_mae": 2.020456075668335,
+        "median_own_clean_ratio": 1.3188107013702393,
+        "masked_standardized_mse": 1.1669203192640694,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|brits": {
+        "mean_mse": 11.99247932434082,
+        "median_mse": 2.1385793685913086,
+        "mean_mae": 1.9331974983215332,
+        "median_own_clean_ratio": 1.2872238159179688,
+        "masked_standardized_mse": 0.8528525046382189,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|nan": {
+        "mean_mse": 13.139391899108887,
+        "median_mse": 2.422122001647949,
+        "mean_mae": 2.0460360050201416,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "native NaN"
+      },
+      "mnar_high|0.7|linear": {
+        "mean_mse": 30.605438232421875,
+        "median_mse": 5.655854225158691,
+        "mean_mae": 3.5411834716796875,
+        "median_own_clean_ratio": 3.5062782764434814,
+        "masked_standardized_mse": 1.5019828558164212,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|oracle": {
+        "mean_mse": 14.53839111328125,
+        "median_mse": 3.2326834201812744,
+        "mean_mae": 2.373569965362549,
+        "median_own_clean_ratio": 1.7787327766418457,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|saits": {
+        "mean_mse": 20.549163818359375,
+        "median_mse": 5.083407402038574,
+        "mean_mae": 2.9599759578704834,
+        "median_own_clean_ratio": 2.845611572265625,
+        "masked_standardized_mse": 1.0082147002254942,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|brits": {
+        "mean_mse": 19.73472785949707,
+        "median_mse": 4.830157279968262,
+        "mean_mae": 2.8833913803100586,
+        "median_own_clean_ratio": 2.8632540702819824,
+        "masked_standardized_mse": 0.9820519962859796,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|nan": {
+        "mean_mse": 42.33063888549805,
+        "median_mse": 6.390298366546631,
+        "mean_mae": 4.0621256828308105,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "native NaN"
+      },
+      "mnar_extreme|0.3|linear": {
+        "mean_mse": 15.11230182647705,
+        "median_mse": 1.7547978162765503,
+        "mean_mae": 1.940003514289856,
+        "median_own_clean_ratio": 1.3065921068191528,
+        "masked_standardized_mse": 1.1965474257884972,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|oracle": {
+        "mean_mse": 12.665112495422363,
+        "median_mse": 1.6907198429107666,
+        "mean_mae": 1.8701568841934204,
+        "median_own_clean_ratio": 1.2148816585540771,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|saits": {
+        "mean_mse": 16.899702072143555,
+        "median_mse": 1.8035683631896973,
+        "mean_mae": 2.0072550773620605,
+        "median_own_clean_ratio": 1.3415446281433105,
+        "masked_standardized_mse": 2.2938611239950526,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|brits": {
+        "mean_mse": 14.055244445800781,
+        "median_mse": 1.771393895149231,
+        "mean_mae": 1.9035152196884155,
+        "median_own_clean_ratio": 1.2936382293701172,
+        "masked_standardized_mse": 0.9928268978045763,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|nan": {
+        "mean_mse": 16.226062774658203,
+        "median_mse": 1.7935824394226074,
+        "mean_mae": 1.9763411283493042,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "native NaN"
+      },
+      "mnar_extreme|0.7|linear": {
+        "mean_mse": 22.735544204711914,
+        "median_mse": 2.601170778274536,
+        "mean_mae": 2.612190008163452,
+        "median_own_clean_ratio": 1.9065709114074707,
+        "masked_standardized_mse": 1.0453443759119248,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|oracle": {
+        "mean_mse": 22.490631103515625,
+        "median_mse": 2.614438056945801,
+        "mean_mae": 2.6488630771636963,
+        "median_own_clean_ratio": 1.9133789539337158,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|saits": {
+        "mean_mse": 22.920085906982422,
+        "median_mse": 2.6256978511810303,
+        "mean_mae": 2.5631463527679443,
+        "median_own_clean_ratio": 1.9518219232559204,
+        "masked_standardized_mse": 1.2766941902109032,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|brits": {
+        "mean_mse": 21.996562957763672,
+        "median_mse": 2.606661319732666,
+        "mean_mae": 2.555835485458374,
+        "median_own_clean_ratio": 1.9516656398773193,
+        "masked_standardized_mse": 0.9585371899456161,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|nan": {
+        "mean_mse": 22.580055236816406,
+        "median_mse": 2.538407325744629,
+        "mean_mae": 2.599365711212158,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "native NaN"
+      }
+    },
+    "stock_plain": {
+      "mcar|0.3|linear": {
+        "mean_mse": 10.870307922363281,
+        "median_mse": 1.372427225112915,
+        "mean_mae": 1.673814296722412,
+        "median_own_clean_ratio": 1.0141401290893555,
+        "masked_standardized_mse": 0.12779760046126545,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|saits": {
+        "mean_mse": 10.175095558166504,
+        "median_mse": 1.3949739933013916,
+        "mean_mae": 1.6613267660140991,
+        "median_own_clean_ratio": 1.013730764389038,
+        "masked_standardized_mse": 0.3453459374942033,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|brits": {
+        "mean_mse": 10.612139701843262,
+        "median_mse": 1.391134262084961,
+        "mean_mae": 1.6678799390792847,
+        "median_own_clean_ratio": 1.0045336484909058,
+        "masked_standardized_mse": 0.1342316250293701,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|nan": {
+        "mean_mse": 10.35606575012207,
+        "median_mse": 1.3334881067276,
+        "mean_mae": 1.6750400066375732,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30083519345238097,
+        "convention": "native NaN"
+      },
+      "mcar|0.7|linear": {
+        "mean_mse": 14.23813247680664,
+        "median_mse": 1.5983185768127441,
+        "mean_mae": 1.96305251121521,
+        "median_own_clean_ratio": 1.2453250885009766,
+        "masked_standardized_mse": 0.32299963969171996,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|saits": {
+        "mean_mse": 15.02505874633789,
+        "median_mse": 2.0628232955932617,
+        "mean_mae": 2.0986263751983643,
+        "median_own_clean_ratio": 1.527944803237915,
+        "masked_standardized_mse": 0.6623309098549975,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|brits": {
+        "mean_mse": 11.996522903442383,
+        "median_mse": 1.7162683010101318,
+        "mean_mae": 1.9141676425933838,
+        "median_own_clean_ratio": 1.2625046968460083,
+        "masked_standardized_mse": 0.25200804433190455,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|nan": {
+        "mean_mse": 11.749155044555664,
+        "median_mse": 1.8418469429016113,
+        "mean_mae": 1.9208101034164429,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.6982384672619047,
+        "convention": "native NaN"
+      },
+      "block|0.3|linear": {
+        "mean_mse": 11.438631057739258,
+        "median_mse": 1.3651621341705322,
+        "mean_mae": 1.7443965673446655,
+        "median_own_clean_ratio": 1.058823823928833,
+        "masked_standardized_mse": 1.3078422257521958,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|saits": {
+        "mean_mse": 10.468426704406738,
+        "median_mse": 1.2656681537628174,
+        "mean_mae": 1.6491215229034424,
+        "median_own_clean_ratio": 1.0072999000549316,
+        "masked_standardized_mse": 0.31081483017193046,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|brits": {
+        "mean_mse": 10.394570350646973,
+        "median_mse": 1.2856440544128418,
+        "mean_mae": 1.6420619487762451,
+        "median_own_clean_ratio": 1.006919026374817,
+        "masked_standardized_mse": 0.351185672070641,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|nan": {
+        "mean_mse": 10.768820762634277,
+        "median_mse": 1.203937292098999,
+        "mean_mae": 1.6534180641174316,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.24883742559523808,
+        "convention": "native NaN"
+      },
+      "block|0.7|linear": {
+        "mean_mse": 17.021696090698242,
+        "median_mse": 1.6278661489486694,
+        "mean_mae": 2.114349365234375,
+        "median_own_clean_ratio": 1.2988967895507812,
+        "masked_standardized_mse": 1.2455244905812504,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|saits": {
+        "mean_mse": 11.081298828125,
+        "median_mse": 1.3993077278137207,
+        "mean_mae": 1.7422358989715576,
+        "median_own_clean_ratio": 1.0661814212799072,
+        "masked_standardized_mse": 0.5353439034669794,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|brits": {
+        "mean_mse": 10.927959442138672,
+        "median_mse": 1.5515007972717285,
+        "mean_mae": 1.7469274997711182,
+        "median_own_clean_ratio": 1.121337890625,
+        "masked_standardized_mse": 0.46136468793520485,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|nan": {
+        "mean_mse": 10.967827796936035,
+        "median_mse": 1.313530683517456,
+        "mean_mae": 1.7000139951705933,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.5075520833333333,
+        "convention": "native NaN"
+      },
+      "mnar_high|0.3|linear": {
+        "mean_mse": 12.073436737060547,
+        "median_mse": 2.255866289138794,
+        "mean_mae": 1.9184303283691406,
+        "median_own_clean_ratio": 1.2207221984863281,
+        "masked_standardized_mse": 0.7556123415275201,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|saits": {
+        "mean_mse": 14.231609344482422,
+        "median_mse": 2.603597640991211,
+        "mean_mae": 2.1839053630828857,
+        "median_own_clean_ratio": 1.4571114778518677,
+        "masked_standardized_mse": 1.1669203192640694,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|brits": {
+        "mean_mse": 12.446210861206055,
+        "median_mse": 2.485664129257202,
+        "mean_mae": 1.968237042427063,
+        "median_own_clean_ratio": 1.22096848487854,
+        "masked_standardized_mse": 0.8528525046382189,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|nan": {
+        "mean_mse": 13.139391899108887,
+        "median_mse": 2.422122001647949,
+        "mean_mae": 2.0460360050201416,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "native NaN"
+      },
+      "mnar_high|0.7|linear": {
+        "mean_mse": 28.88033103942871,
+        "median_mse": 5.402073860168457,
+        "mean_mae": 3.404503107070923,
+        "median_own_clean_ratio": 3.309462308883667,
+        "masked_standardized_mse": 1.5019828558164212,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|saits": {
+        "mean_mse": 18.174549102783203,
+        "median_mse": 4.723384857177734,
+        "mean_mae": 2.723140239715576,
+        "median_own_clean_ratio": 2.572033405303955,
+        "masked_standardized_mse": 1.0082147002254942,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|brits": {
+        "mean_mse": 18.283702850341797,
+        "median_mse": 4.6284403800964355,
+        "mean_mae": 2.7226414680480957,
+        "median_own_clean_ratio": 2.438074827194214,
+        "masked_standardized_mse": 0.9820519962859796,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|nan": {
+        "mean_mse": 42.33063888549805,
+        "median_mse": 6.390298366546631,
+        "mean_mae": 4.0621256828308105,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "native NaN"
+      },
+      "mnar_extreme|0.3|linear": {
+        "mean_mse": 14.915721893310547,
+        "median_mse": 1.783585548400879,
+        "mean_mae": 1.9006458520889282,
+        "median_own_clean_ratio": 1.235973596572876,
+        "masked_standardized_mse": 1.1965474257884972,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|saits": {
+        "mean_mse": 20.708581924438477,
+        "median_mse": 1.9587361812591553,
+        "mean_mae": 2.169445276260376,
+        "median_own_clean_ratio": 1.4301995038986206,
+        "masked_standardized_mse": 2.2938611239950526,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|brits": {
+        "mean_mse": 13.562779426574707,
+        "median_mse": 1.9208171367645264,
+        "mean_mae": 1.9078497886657715,
+        "median_own_clean_ratio": 1.2157773971557617,
+        "masked_standardized_mse": 0.9928268978045763,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|nan": {
+        "mean_mse": 16.226062774658203,
+        "median_mse": 1.7935824394226074,
+        "mean_mae": 1.9763411283493042,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "native NaN"
+      },
+      "mnar_extreme|0.7|linear": {
+        "mean_mse": 22.13795280456543,
+        "median_mse": 2.622011661529541,
+        "mean_mae": 2.5301198959350586,
+        "median_own_clean_ratio": 1.8725059032440186,
+        "masked_standardized_mse": 1.0453443759119248,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|oracle": {
+        "mean_mse": 10.813690185546875,
+        "median_mse": 1.3290531635284424,
+        "mean_mae": 1.6390210390090942,
+        "median_own_clean_ratio": 1.0,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|saits": {
+        "mean_mse": 24.82021141052246,
+        "median_mse": 2.904604911804199,
+        "mean_mae": 2.6491799354553223,
+        "median_own_clean_ratio": 2.115842819213867,
+        "masked_standardized_mse": 1.2766941902109032,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|brits": {
+        "mean_mse": 20.947465896606445,
+        "median_mse": 2.6458778381347656,
+        "mean_mae": 2.574171781539917,
+        "median_own_clean_ratio": 2.1120448112487793,
+        "masked_standardized_mse": 0.9585371899456161,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|nan": {
+        "mean_mse": 22.580055236816406,
+        "median_mse": 2.538407325744629,
+        "mean_mae": 2.599365711212158,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "native NaN"
+      }
+    },
+    "published_Q50": {
+      "mcar|0.3|linear": {
+        "mean_mse": 11.370817184448242,
+        "median_mse": 1.313533067703247,
+        "mean_mae": 1.7246228456497192,
+        "median_own_clean_ratio": 1.0332826375961304,
+        "masked_standardized_mse": 0.12779760046126545,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|oracle": {
+        "mean_mse": 11.239482879638672,
+        "median_mse": 1.3319939374923706,
+        "mean_mae": 1.7126911878585815,
+        "median_own_clean_ratio": 1.0310521125793457,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|saits": {
+        "mean_mse": 11.460580825805664,
+        "median_mse": 1.3071250915527344,
+        "mean_mae": 1.7304410934448242,
+        "median_own_clean_ratio": 1.0357598066329956,
+        "masked_standardized_mse": 0.3453459374942033,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|brits": {
+        "mean_mse": 11.355433464050293,
+        "median_mse": 1.2795016765594482,
+        "mean_mae": 1.724109172821045,
+        "median_own_clean_ratio": 1.0290865898132324,
+        "masked_standardized_mse": 0.1342316250293701,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|nan": {
+        "mean_mse": 11.09535026550293,
+        "median_mse": 1.4236717224121094,
+        "mean_mae": 1.7441482543945312,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30083519345238097,
+        "convention": "dual zero-content declaration"
+      },
+      "mcar|0.7|linear": {
+        "mean_mse": 14.131612777709961,
+        "median_mse": 1.6086506843566895,
+        "mean_mae": 1.9974864721298218,
+        "median_own_clean_ratio": 1.2256991863250732,
+        "masked_standardized_mse": 0.32299963969171996,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|oracle": {
+        "mean_mse": 13.062376976013184,
+        "median_mse": 1.6577982902526855,
+        "mean_mae": 1.9743664264678955,
+        "median_own_clean_ratio": 1.218285083770752,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|saits": {
+        "mean_mse": 14.832771301269531,
+        "median_mse": 1.6318187713623047,
+        "mean_mae": 1.9516956806182861,
+        "median_own_clean_ratio": 1.2242623567581177,
+        "masked_standardized_mse": 0.6623309098549975,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|brits": {
+        "mean_mse": 13.09093952178955,
+        "median_mse": 1.5981910228729248,
+        "mean_mae": 1.987836480140686,
+        "median_own_clean_ratio": 1.19497549533844,
+        "masked_standardized_mse": 0.25200804433190455,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|nan": {
+        "mean_mse": 13.63061237335205,
+        "median_mse": 1.6110966205596924,
+        "mean_mae": 2.0022971630096436,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.6982384672619047,
+        "convention": "dual zero-content declaration"
+      },
+      "block|0.3|linear": {
+        "mean_mse": 11.178485870361328,
+        "median_mse": 1.3153756856918335,
+        "mean_mae": 1.7095712423324585,
+        "median_own_clean_ratio": 1.0117361545562744,
+        "masked_standardized_mse": 1.3078422257521958,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|oracle": {
+        "mean_mse": 10.870185852050781,
+        "median_mse": 1.241477608680725,
+        "mean_mae": 1.685821771621704,
+        "median_own_clean_ratio": 1.0073418617248535,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|saits": {
+        "mean_mse": 10.9265775680542,
+        "median_mse": 1.2431657314300537,
+        "mean_mae": 1.6867834329605103,
+        "median_own_clean_ratio": 1.0077502727508545,
+        "masked_standardized_mse": 0.31081483017193046,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|brits": {
+        "mean_mse": 10.997652053833008,
+        "median_mse": 1.263737440109253,
+        "mean_mae": 1.700386643409729,
+        "median_own_clean_ratio": 1.0096070766448975,
+        "masked_standardized_mse": 0.351185672070641,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|nan": {
+        "mean_mse": 10.878397941589355,
+        "median_mse": 1.2921736240386963,
+        "mean_mae": 1.6982661485671997,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.24883742559523808,
+        "convention": "dual zero-content declaration"
+      },
+      "block|0.7|linear": {
+        "mean_mse": 12.523223876953125,
+        "median_mse": 1.4966158866882324,
+        "mean_mae": 1.8113059997558594,
+        "median_own_clean_ratio": 1.0777028799057007,
+        "masked_standardized_mse": 1.2455244905812504,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|oracle": {
+        "mean_mse": 11.21460247039795,
+        "median_mse": 1.3936793804168701,
+        "mean_mae": 1.7367171049118042,
+        "median_own_clean_ratio": 1.0373611450195312,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|saits": {
+        "mean_mse": 11.54678726196289,
+        "median_mse": 1.3165953159332275,
+        "mean_mae": 1.7389302253723145,
+        "median_own_clean_ratio": 1.026737928390503,
+        "masked_standardized_mse": 0.5353439034669794,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|brits": {
+        "mean_mse": 11.396981239318848,
+        "median_mse": 1.3022516965866089,
+        "mean_mae": 1.744925856590271,
+        "median_own_clean_ratio": 1.0358641147613525,
+        "masked_standardized_mse": 0.46136468793520485,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|nan": {
+        "mean_mse": 11.34316349029541,
+        "median_mse": 1.5053532123565674,
+        "mean_mae": 1.7670204639434814,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.5075520833333333,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_high|0.3|linear": {
+        "mean_mse": 11.11941909790039,
+        "median_mse": 1.8306728601455688,
+        "mean_mae": 1.7659964561462402,
+        "median_own_clean_ratio": 1.0958366394042969,
+        "masked_standardized_mse": 0.7556123415275201,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|oracle": {
+        "mean_mse": 11.427156448364258,
+        "median_mse": 1.6048493385314941,
+        "mean_mae": 1.827696442604065,
+        "median_own_clean_ratio": 1.0765810012817383,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|saits": {
+        "mean_mse": 11.713153839111328,
+        "median_mse": 1.975792407989502,
+        "mean_mae": 1.8630625009536743,
+        "median_own_clean_ratio": 1.1783323287963867,
+        "masked_standardized_mse": 1.1669203192640694,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|brits": {
+        "mean_mse": 11.408937454223633,
+        "median_mse": 1.9017434120178223,
+        "mean_mae": 1.8094338178634644,
+        "median_own_clean_ratio": 1.1100351810455322,
+        "masked_standardized_mse": 0.8528525046382189,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|nan": {
+        "mean_mse": 13.414687156677246,
+        "median_mse": 2.787863254547119,
+        "mean_mae": 2.13832688331604,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_high|0.7|linear": {
+        "mean_mse": 19.325847625732422,
+        "median_mse": 4.410306930541992,
+        "mean_mae": 2.8089773654937744,
+        "median_own_clean_ratio": 2.550719738006592,
+        "masked_standardized_mse": 1.5019828558164212,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|oracle": {
+        "mean_mse": 16.336912155151367,
+        "median_mse": 2.4620938301086426,
+        "mean_mae": 2.4403622150421143,
+        "median_own_clean_ratio": 1.5447295904159546,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|saits": {
+        "mean_mse": 15.07571792602539,
+        "median_mse": 4.216325759887695,
+        "mean_mae": 2.387223720550537,
+        "median_own_clean_ratio": 1.904144287109375,
+        "masked_standardized_mse": 1.0082147002254942,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|brits": {
+        "mean_mse": 14.022640228271484,
+        "median_mse": 4.020048141479492,
+        "mean_mae": 2.306100606918335,
+        "median_own_clean_ratio": 1.7986314296722412,
+        "masked_standardized_mse": 0.9820519962859796,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|nan": {
+        "mean_mse": 21.00707244873047,
+        "median_mse": 6.06179141998291,
+        "mean_mae": 3.065922737121582,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_extreme|0.3|linear": {
+        "mean_mse": 14.686102867126465,
+        "median_mse": 1.4660749435424805,
+        "mean_mae": 1.847077488899231,
+        "median_own_clean_ratio": 1.1807527542114258,
+        "masked_standardized_mse": 1.1965474257884972,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|oracle": {
+        "mean_mse": 11.74547290802002,
+        "median_mse": 1.3486442565917969,
+        "mean_mae": 1.7403568029403687,
+        "median_own_clean_ratio": 1.0543402433395386,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|saits": {
+        "mean_mse": 18.804105758666992,
+        "median_mse": 1.5311815738677979,
+        "mean_mae": 2.0232815742492676,
+        "median_own_clean_ratio": 1.304284691810608,
+        "masked_standardized_mse": 2.2938611239950526,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|brits": {
+        "mean_mse": 13.819201469421387,
+        "median_mse": 1.5114386081695557,
+        "mean_mae": 1.8376460075378418,
+        "median_own_clean_ratio": 1.1475228071212769,
+        "masked_standardized_mse": 0.9928268978045763,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|nan": {
+        "mean_mse": 14.727795600891113,
+        "median_mse": 1.9011059999465942,
+        "mean_mae": 1.929527759552002,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_extreme|0.7|linear": {
+        "mean_mse": 20.662656784057617,
+        "median_mse": 2.3886821269989014,
+        "mean_mae": 2.4077961444854736,
+        "median_own_clean_ratio": 1.8018791675567627,
+        "masked_standardized_mse": 1.0453443759119248,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|oracle": {
+        "mean_mse": 15.514159202575684,
+        "median_mse": 1.8324501514434814,
+        "mean_mae": 2.204584836959839,
+        "median_own_clean_ratio": 1.3417057991027832,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|saits": {
+        "mean_mse": 23.47496795654297,
+        "median_mse": 2.2638838291168213,
+        "mean_mae": 2.5067343711853027,
+        "median_own_clean_ratio": 1.8862605094909668,
+        "masked_standardized_mse": 1.2766941902109032,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|brits": {
+        "mean_mse": 18.336299896240234,
+        "median_mse": 2.1790175437927246,
+        "mean_mae": 2.2390472888946533,
+        "median_own_clean_ratio": 1.7252426147460938,
+        "masked_standardized_mse": 0.9585371899456161,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|nan": {
+        "mean_mse": 24.033449172973633,
+        "median_mse": 2.9028871059417725,
+        "mean_mae": 2.751490592956543,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "dual zero-content declaration"
+      }
+    },
+    "matched_native": {
+      "mcar|0.3|linear": {
+        "mean_mse": 10.52187442779541,
+        "median_mse": 1.3925026655197144,
+        "mean_mae": 1.6903923749923706,
+        "median_own_clean_ratio": 1.043989896774292,
+        "masked_standardized_mse": 0.12779760046126545,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|oracle": {
+        "mean_mse": 10.564774513244629,
+        "median_mse": 1.391842007637024,
+        "mean_mae": 1.6933461427688599,
+        "median_own_clean_ratio": 1.0478312969207764,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|saits": {
+        "mean_mse": 10.441662788391113,
+        "median_mse": 1.3867783546447754,
+        "mean_mae": 1.68245267868042,
+        "median_own_clean_ratio": 1.040554404258728,
+        "masked_standardized_mse": 0.3453459374942033,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|brits": {
+        "mean_mse": 10.474730491638184,
+        "median_mse": 1.385536789894104,
+        "mean_mae": 1.6843900680541992,
+        "median_own_clean_ratio": 1.0400104522705078,
+        "masked_standardized_mse": 0.1342316250293701,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|nan": {
+        "mean_mse": 10.57762336730957,
+        "median_mse": 1.3930399417877197,
+        "mean_mae": 1.6935938596725464,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30083519345238097,
+        "convention": "native NaN"
+      },
+      "mcar|0.7|linear": {
+        "mean_mse": 11.968783378601074,
+        "median_mse": 1.5066711902618408,
+        "mean_mae": 1.875472903251648,
+        "median_own_clean_ratio": 1.1972360610961914,
+        "masked_standardized_mse": 0.32299963969171996,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|oracle": {
+        "mean_mse": 12.196783065795898,
+        "median_mse": 1.5628306865692139,
+        "mean_mae": 1.9068423509597778,
+        "median_own_clean_ratio": 1.2223381996154785,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|saits": {
+        "mean_mse": 11.715885162353516,
+        "median_mse": 1.4393384456634521,
+        "mean_mae": 1.832242727279663,
+        "median_own_clean_ratio": 1.1695926189422607,
+        "masked_standardized_mse": 0.6623309098549975,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|brits": {
+        "mean_mse": 11.759922981262207,
+        "median_mse": 1.4630827903747559,
+        "mean_mae": 1.8459426164627075,
+        "median_own_clean_ratio": 1.1727771759033203,
+        "masked_standardized_mse": 0.25200804433190455,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|nan": {
+        "mean_mse": 12.283919334411621,
+        "median_mse": 1.5387368202209473,
+        "mean_mae": 1.9100152254104614,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.6982384672619047,
+        "convention": "native NaN"
+      },
+      "block|0.3|linear": {
+        "mean_mse": 10.482159614562988,
+        "median_mse": 1.2782649993896484,
+        "mean_mae": 1.6544626951217651,
+        "median_own_clean_ratio": 1.0129446983337402,
+        "masked_standardized_mse": 1.3078422257521958,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|oracle": {
+        "mean_mse": 10.465461730957031,
+        "median_mse": 1.2915230989456177,
+        "mean_mae": 1.6520074605941772,
+        "median_own_clean_ratio": 1.0103309154510498,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|saits": {
+        "mean_mse": 10.398320198059082,
+        "median_mse": 1.2544169425964355,
+        "mean_mae": 1.6476566791534424,
+        "median_own_clean_ratio": 1.0081934928894043,
+        "masked_standardized_mse": 0.31081483017193046,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|brits": {
+        "mean_mse": 10.456549644470215,
+        "median_mse": 1.2413666248321533,
+        "mean_mae": 1.6559818983078003,
+        "median_own_clean_ratio": 1.0076425075531006,
+        "masked_standardized_mse": 0.351185672070641,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|nan": {
+        "mean_mse": 10.482109069824219,
+        "median_mse": 1.2595083713531494,
+        "mean_mae": 1.6508363485336304,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.24883742559523808,
+        "convention": "native NaN"
+      },
+      "block|0.7|linear": {
+        "mean_mse": 10.986985206604004,
+        "median_mse": 1.3492882251739502,
+        "mean_mae": 1.7210404872894287,
+        "median_own_clean_ratio": 1.0429151058197021,
+        "masked_standardized_mse": 1.2455244905812504,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|oracle": {
+        "mean_mse": 10.889771461486816,
+        "median_mse": 1.418364405632019,
+        "mean_mae": 1.7099523544311523,
+        "median_own_clean_ratio": 1.0520389080047607,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|saits": {
+        "mean_mse": 10.829029083251953,
+        "median_mse": 1.2975517511367798,
+        "mean_mae": 1.7057887315750122,
+        "median_own_clean_ratio": 1.0342991352081299,
+        "masked_standardized_mse": 0.5353439034669794,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|brits": {
+        "mean_mse": 10.883221626281738,
+        "median_mse": 1.355567216873169,
+        "mean_mae": 1.7135509252548218,
+        "median_own_clean_ratio": 1.0383250713348389,
+        "masked_standardized_mse": 0.46136468793520485,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|nan": {
+        "mean_mse": 10.97923755645752,
+        "median_mse": 1.371683955192566,
+        "mean_mae": 1.7146201133728027,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.5075520833333333,
+        "convention": "native NaN"
+      },
+      "mnar_high|0.3|linear": {
+        "mean_mse": 11.567115783691406,
+        "median_mse": 2.046318292617798,
+        "mean_mae": 1.8702707290649414,
+        "median_own_clean_ratio": 1.2227637767791748,
+        "masked_standardized_mse": 0.7556123415275201,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|oracle": {
+        "mean_mse": 11.520492553710938,
+        "median_mse": 1.777543067932129,
+        "mean_mae": 1.826878309249878,
+        "median_own_clean_ratio": 1.179233431816101,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|saits": {
+        "mean_mse": 11.700872421264648,
+        "median_mse": 2.1954050064086914,
+        "mean_mae": 1.9100767374038696,
+        "median_own_clean_ratio": 1.26006281375885,
+        "masked_standardized_mse": 1.1669203192640694,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|brits": {
+        "mean_mse": 11.590448379516602,
+        "median_mse": 2.030210494995117,
+        "mean_mae": 1.8754193782806396,
+        "median_own_clean_ratio": 1.2290624380111694,
+        "masked_standardized_mse": 0.8528525046382189,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|nan": {
+        "mean_mse": 11.879992485046387,
+        "median_mse": 2.1753621101379395,
+        "mean_mae": 1.9103280305862427,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "native NaN"
+      },
+      "mnar_high|0.7|linear": {
+        "mean_mse": 20.961400985717773,
+        "median_mse": 4.393057823181152,
+        "mean_mae": 2.8958725929260254,
+        "median_own_clean_ratio": 2.7422258853912354,
+        "masked_standardized_mse": 1.5019828558164212,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|oracle": {
+        "mean_mse": 13.698005676269531,
+        "median_mse": 2.646760940551758,
+        "mean_mae": 2.2005832195281982,
+        "median_own_clean_ratio": 1.5972011089324951,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|saits": {
+        "mean_mse": 15.60635757446289,
+        "median_mse": 4.472187519073486,
+        "mean_mae": 2.492166519165039,
+        "median_own_clean_ratio": 2.192932605743408,
+        "masked_standardized_mse": 1.0082147002254942,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|brits": {
+        "mean_mse": 15.767613410949707,
+        "median_mse": 4.1746697425842285,
+        "mean_mae": 2.4866199493408203,
+        "median_own_clean_ratio": 2.2067437171936035,
+        "masked_standardized_mse": 0.9820519962859796,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|nan": {
+        "mean_mse": 20.97333526611328,
+        "median_mse": 4.622198104858398,
+        "mean_mae": 2.8418235778808594,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "native NaN"
+      },
+      "mnar_extreme|0.3|linear": {
+        "mean_mse": 15.408370018005371,
+        "median_mse": 1.5917925834655762,
+        "mean_mae": 1.9096513986587524,
+        "median_own_clean_ratio": 1.276775598526001,
+        "masked_standardized_mse": 1.1965474257884972,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|oracle": {
+        "mean_mse": 13.842857360839844,
+        "median_mse": 1.5327303409576416,
+        "mean_mae": 1.8654626607894897,
+        "median_own_clean_ratio": 1.202318787574768,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|saits": {
+        "mean_mse": 16.946971893310547,
+        "median_mse": 1.5908987522125244,
+        "mean_mae": 1.9622477293014526,
+        "median_own_clean_ratio": 1.291147232055664,
+        "masked_standardized_mse": 2.2938611239950526,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|brits": {
+        "mean_mse": 14.638130187988281,
+        "median_mse": 1.5632416009902954,
+        "mean_mae": 1.8809924125671387,
+        "median_own_clean_ratio": 1.257112741470337,
+        "masked_standardized_mse": 0.9928268978045763,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|nan": {
+        "mean_mse": 16.297460556030273,
+        "median_mse": 1.6110025644302368,
+        "mean_mae": 1.937999963760376,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "native NaN"
+      },
+      "mnar_extreme|0.7|linear": {
+        "mean_mse": 21.686351776123047,
+        "median_mse": 2.4417343139648438,
+        "mean_mae": 2.520857095718384,
+        "median_own_clean_ratio": 1.806563138961792,
+        "masked_standardized_mse": 1.0453443759119248,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|oracle": {
+        "mean_mse": 21.23590087890625,
+        "median_mse": 2.4436357021331787,
+        "mean_mae": 2.5218894481658936,
+        "median_own_clean_ratio": 1.8201099634170532,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|saits": {
+        "mean_mse": 22.744094848632812,
+        "median_mse": 2.408616304397583,
+        "mean_mae": 2.506355047225952,
+        "median_own_clean_ratio": 1.8337236642837524,
+        "masked_standardized_mse": 1.2766941902109032,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|brits": {
+        "mean_mse": 20.75590705871582,
+        "median_mse": 2.4142682552337646,
+        "mean_mae": 2.4649908542633057,
+        "median_own_clean_ratio": 1.8475170135498047,
+        "masked_standardized_mse": 0.9585371899456161,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|nan": {
+        "mean_mse": 21.55965805053711,
+        "median_mse": 2.400132894515991,
+        "mean_mae": 2.51118540763855,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "native NaN"
+      }
+    },
+    "matched_dual": {
+      "mcar|0.3|linear": {
+        "mean_mse": 11.4685640335083,
+        "median_mse": 1.3554662466049194,
+        "mean_mae": 1.7289948463439941,
+        "median_own_clean_ratio": 1.0422204732894897,
+        "masked_standardized_mse": 0.12779760046126545,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|oracle": {
+        "mean_mse": 11.29874038696289,
+        "median_mse": 1.299999475479126,
+        "mean_mae": 1.7129738330841064,
+        "median_own_clean_ratio": 1.0300183296203613,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|saits": {
+        "mean_mse": 11.44515609741211,
+        "median_mse": 1.3490221500396729,
+        "mean_mae": 1.729670763015747,
+        "median_own_clean_ratio": 1.0333073139190674,
+        "masked_standardized_mse": 0.3453459374942033,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|brits": {
+        "mean_mse": 11.420434951782227,
+        "median_mse": 1.359553337097168,
+        "mean_mae": 1.7283110618591309,
+        "median_own_clean_ratio": 1.035771131515503,
+        "masked_standardized_mse": 0.1342316250293701,
+        "actual_missing_rate": 0.30083519345238097
+      },
+      "mcar|0.3|nan": {
+        "mean_mse": 11.026495933532715,
+        "median_mse": 1.406667947769165,
+        "mean_mae": 1.7474886178970337,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30083519345238097,
+        "convention": "dual zero-content declaration"
+      },
+      "mcar|0.7|linear": {
+        "mean_mse": 13.986204147338867,
+        "median_mse": 1.6241778135299683,
+        "mean_mae": 1.9945354461669922,
+        "median_own_clean_ratio": 1.2221647500991821,
+        "masked_standardized_mse": 0.32299963969171996,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|oracle": {
+        "mean_mse": 12.857394218444824,
+        "median_mse": 1.664848804473877,
+        "mean_mae": 1.9690455198287964,
+        "median_own_clean_ratio": 1.1962132453918457,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|saits": {
+        "mean_mse": 14.307458877563477,
+        "median_mse": 1.5702941417694092,
+        "mean_mae": 1.935112714767456,
+        "median_own_clean_ratio": 1.1952970027923584,
+        "masked_standardized_mse": 0.6623309098549975,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|brits": {
+        "mean_mse": 12.968689918518066,
+        "median_mse": 1.5833892822265625,
+        "mean_mae": 1.986476182937622,
+        "median_own_clean_ratio": 1.1785764694213867,
+        "masked_standardized_mse": 0.25200804433190455,
+        "actual_missing_rate": 0.6982384672619047
+      },
+      "mcar|0.7|nan": {
+        "mean_mse": 13.182123184204102,
+        "median_mse": 1.6206468343734741,
+        "mean_mae": 1.9980449676513672,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.6982384672619047,
+        "convention": "dual zero-content declaration"
+      },
+      "block|0.3|linear": {
+        "mean_mse": 11.213669776916504,
+        "median_mse": 1.3397870063781738,
+        "mean_mae": 1.709856629371643,
+        "median_own_clean_ratio": 1.0096030235290527,
+        "masked_standardized_mse": 1.3078422257521958,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|oracle": {
+        "mean_mse": 10.931459426879883,
+        "median_mse": 1.2856372594833374,
+        "mean_mae": 1.6880934238433838,
+        "median_own_clean_ratio": 1.0070459842681885,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|saits": {
+        "mean_mse": 10.985255241394043,
+        "median_mse": 1.3014733791351318,
+        "mean_mae": 1.6892057657241821,
+        "median_own_clean_ratio": 1.005929708480835,
+        "masked_standardized_mse": 0.31081483017193046,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|brits": {
+        "mean_mse": 11.050803184509277,
+        "median_mse": 1.304398536682129,
+        "mean_mae": 1.702052116394043,
+        "median_own_clean_ratio": 1.0036582946777344,
+        "masked_standardized_mse": 0.351185672070641,
+        "actual_missing_rate": 0.24883742559523808
+      },
+      "block|0.3|nan": {
+        "mean_mse": 10.893074035644531,
+        "median_mse": 1.2777116298675537,
+        "mean_mae": 1.6965590715408325,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.24883742559523808,
+        "convention": "dual zero-content declaration"
+      },
+      "block|0.7|linear": {
+        "mean_mse": 12.562667846679688,
+        "median_mse": 1.4397485256195068,
+        "mean_mae": 1.8104171752929688,
+        "median_own_clean_ratio": 1.0652098655700684,
+        "masked_standardized_mse": 1.2455244905812504,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|oracle": {
+        "mean_mse": 11.323105812072754,
+        "median_mse": 1.3909388780593872,
+        "mean_mae": 1.743645191192627,
+        "median_own_clean_ratio": 1.0330533981323242,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|saits": {
+        "mean_mse": 11.637578010559082,
+        "median_mse": 1.3781532049179077,
+        "mean_mae": 1.7417656183242798,
+        "median_own_clean_ratio": 1.027066946029663,
+        "masked_standardized_mse": 0.5353439034669794,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|brits": {
+        "mean_mse": 11.43485164642334,
+        "median_mse": 1.311168909072876,
+        "mean_mae": 1.7431089878082275,
+        "median_own_clean_ratio": 1.0341439247131348,
+        "masked_standardized_mse": 0.46136468793520485,
+        "actual_missing_rate": 0.5075520833333333
+      },
+      "block|0.7|nan": {
+        "mean_mse": 11.38564682006836,
+        "median_mse": 1.480460524559021,
+        "mean_mae": 1.7685786485671997,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.5075520833333333,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_high|0.3|linear": {
+        "mean_mse": 11.256192207336426,
+        "median_mse": 1.8589799404144287,
+        "mean_mae": 1.7736605405807495,
+        "median_own_clean_ratio": 1.0979801416397095,
+        "masked_standardized_mse": 0.7556123415275201,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|oracle": {
+        "mean_mse": 11.467830657958984,
+        "median_mse": 1.5737396478652954,
+        "mean_mae": 1.813576579093933,
+        "median_own_clean_ratio": 1.0668163299560547,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|saits": {
+        "mean_mse": 11.864609718322754,
+        "median_mse": 1.9925024509429932,
+        "mean_mae": 1.8779551982879639,
+        "median_own_clean_ratio": 1.1763218641281128,
+        "masked_standardized_mse": 1.1669203192640694,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|brits": {
+        "mean_mse": 11.513010025024414,
+        "median_mse": 1.9000465869903564,
+        "mean_mae": 1.8098191022872925,
+        "median_own_clean_ratio": 1.096794605255127,
+        "masked_standardized_mse": 0.8528525046382189,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_high|0.3|nan": {
+        "mean_mse": 13.611882209777832,
+        "median_mse": 2.8821988105773926,
+        "mean_mae": 2.1635425090789795,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_high|0.7|linear": {
+        "mean_mse": 19.01156234741211,
+        "median_mse": 4.407941818237305,
+        "mean_mae": 2.7899739742279053,
+        "median_own_clean_ratio": 2.501168727874756,
+        "masked_standardized_mse": 1.5019828558164212,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|oracle": {
+        "mean_mse": 16.642757415771484,
+        "median_mse": 2.4236483573913574,
+        "mean_mae": 2.4645917415618896,
+        "median_own_clean_ratio": 1.5932869911193848,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|saits": {
+        "mean_mse": 15.118852615356445,
+        "median_mse": 4.074689865112305,
+        "mean_mae": 2.3821191787719727,
+        "median_own_clean_ratio": 1.8604860305786133,
+        "masked_standardized_mse": 1.0082147002254942,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|brits": {
+        "mean_mse": 14.373876571655273,
+        "median_mse": 4.027466773986816,
+        "mean_mae": 2.3258180618286133,
+        "median_own_clean_ratio": 1.736755132675171,
+        "masked_standardized_mse": 0.9820519962859796,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_high|0.7|nan": {
+        "mean_mse": 20.70626449584961,
+        "median_mse": 6.084654808044434,
+        "mean_mae": 3.0511672496795654,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_extreme|0.3|linear": {
+        "mean_mse": 14.505313873291016,
+        "median_mse": 1.5071841478347778,
+        "mean_mae": 1.8442285060882568,
+        "median_own_clean_ratio": 1.1758183240890503,
+        "masked_standardized_mse": 1.1965474257884972,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|oracle": {
+        "mean_mse": 11.795025825500488,
+        "median_mse": 1.3590772151947021,
+        "mean_mae": 1.7374802827835083,
+        "median_own_clean_ratio": 1.0510575771331787,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|saits": {
+        "mean_mse": 18.560348510742188,
+        "median_mse": 1.5232219696044922,
+        "mean_mae": 2.0169410705566406,
+        "median_own_clean_ratio": 1.3011903762817383,
+        "masked_standardized_mse": 2.2938611239950526,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|brits": {
+        "mean_mse": 13.755760192871094,
+        "median_mse": 1.5095787048339844,
+        "mean_mae": 1.8420857191085815,
+        "median_own_clean_ratio": 1.145473837852478,
+        "masked_standardized_mse": 0.9928268978045763,
+        "actual_missing_rate": 0.30078125
+      },
+      "mnar_extreme|0.3|nan": {
+        "mean_mse": 14.339010238647461,
+        "median_mse": 1.9135630130767822,
+        "mean_mae": 1.925073266029358,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.30078125,
+        "convention": "dual zero-content declaration"
+      },
+      "mnar_extreme|0.7|linear": {
+        "mean_mse": 20.692991256713867,
+        "median_mse": 2.3402271270751953,
+        "mean_mae": 2.408397912979126,
+        "median_own_clean_ratio": 1.7704728841781616,
+        "masked_standardized_mse": 1.0453443759119248,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|oracle": {
+        "mean_mse": 15.692756652832031,
+        "median_mse": 1.8389126062393188,
+        "mean_mae": 2.2211122512817383,
+        "median_own_clean_ratio": 1.3371169567108154,
+        "masked_standardized_mse": 0.0,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|saits": {
+        "mean_mse": 23.359561920166016,
+        "median_mse": 2.2543654441833496,
+        "mean_mae": 2.5013537406921387,
+        "median_own_clean_ratio": 1.867863655090332,
+        "masked_standardized_mse": 1.2766941902109032,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|brits": {
+        "mean_mse": 18.485877990722656,
+        "median_mse": 2.1775426864624023,
+        "mean_mae": 2.241180181503296,
+        "median_own_clean_ratio": 1.7090253829956055,
+        "masked_standardized_mse": 0.9585371899456161,
+        "actual_missing_rate": 0.701171875
+      },
+      "mnar_extreme|0.7|nan": {
+        "mean_mse": 23.895580291748047,
+        "median_mse": 2.8546853065490723,
+        "mean_mae": 2.7366161346435547,
+        "masked_standardized_mse": null,
+        "actual_missing_rate": 0.701171875,
+        "convention": "dual zero-content declaration"
+      }
+    }
+  },
+  "elapsed_seconds": 47.95600010175258
+}
