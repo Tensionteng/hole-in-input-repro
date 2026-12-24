@@ -1,8 +1,6 @@
 #!/usr/bin/env python
-"""Figure 1 (intro): the missingness problem on the field's own data, three panels.
-
-Same measurements as make_fig_charac.py (which this supersedes): mechanism-not-rate,
-the silent interval failure, and the fill reversal between two real deployments.
+"""Missingness effects in three panels: exact-count mechanisms, interval
+coverage and the fill reversal between two real deployments.
 No panel letters -- the caption reads left/middle/right. Writes figures/fig_problem.pdf.
 """
 import json, os
@@ -16,26 +14,34 @@ J = lambda *p: json.load(open(os.path.join(EXP, *p)))
 plt.rcParams.update({"font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8.4,
                      "legend.fontsize": 7.2, "xtick.labelsize": 7.2, "ytick.labelsize": 7.2,
                      "axes.spines.top": False, "axes.spines.right": False,
-                     "pdf.fonttype": 42, "figure.dpi": 200})
+                     "pdf.fonttype": 42, "ps.fonttype": 42, "figure.dpi": 200})
 DS = ("ETTh1", "ETTm1", "weather")
 RATES = (0.1, 0.3, 0.5, 0.7)
 MECHS = [("mcar", "scattered", "#2c6fad"), ("block", "block", "#5aa0d0"),
          ("mnar_high", "censoring", "#c0392b"), ("mnar_extreme", "extreme cens.", "#e08a5d")]
+EXPECTED = {
+    "mcar": (1.0001, 0.9936, 0.9950, 1.0738),
+    "block": (0.9833, 1.0530, 1.3132, 2.0712),
+    "mnar_high": (0.9972, 1.1187, 1.3639, 2.1738),
+    "mnar_extreme": (1.0098, 1.1930, 1.3131, 1.5804),
+}
 
 fig, axes = plt.subplots(1, 3, figsize=(7.1, 1.95))
 
-# left: mechanism, not rate
-R = J("s05_characterization", "s5_missing_results.json")["bolt"]
+# left: mechanism effects at exact missing-point counts
+exact = {ds: J("s05_characterization", "exact_count", f"{ds}.json") for ds in DS}
+x = np.array([np.ceil(rate * 512) / 512 for rate in RATES])
 ax = axes[0]
 for m, lab, col in MECHS:
-    y = []
-    for p in RATES:
-        v = [R[d][f"{m}:linear:{p}"]["mse"] / R[d]["clean:none:0.0"]["mse"] for d in DS
-             if f"{m}:linear:{p}" in R[d]]
-        y.append(np.mean(v))
-    ax.plot(RATES, y, "-o", color=col, lw=1.6, ms=3.6, label=lab)
+    y = np.array([np.mean([exact[d]["cells"][f"{m}:linear:{p}"]["relmse_vs_clean"] for d in DS])
+                  for p in RATES])
+    assert np.allclose(y, EXPECTED[m], atol=5e-5, rtol=0), (m, y)
+    ax.plot(x, y, "-o", color=col, lw=1.6, ms=3.6, label=lab)
 ax.axhline(1, color="k", ls=":", lw=.7)
-ax.set_xlabel("missingness rate"); ax.set_ylabel("relMSE vs clean")
+ax.set_xlabel("missing points per channel (of 512)")
+ax.set_ylabel("relMSE vs clean")
+ax.set_xticks(x)
+ax.set_xticklabels([f"{int(np.ceil(rate * 512))}" for rate in RATES])
 ax.legend(frameon=False, handlelength=1.5, loc="upper left")
 
 # middle: the silent failure, as a trajectory in (width, coverage)
